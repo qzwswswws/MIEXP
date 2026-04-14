@@ -1,0 +1,10 @@
+model,setting,mean_test_acc,subject_values
+eegnet,unfiltered,0.7468750000000001,S1=0.7344/S5=0.6562/S9=0.8500
+eegnet,filtered,0.6041666666666666,S1=0.5875/S5=0.5406/S9=0.6844
+eegnet,weighted,0.740625,S1=0.6969/S5=0.6969/S9=0.8281
+conformer_b2,unfiltered,0.678125,S1=0.6375/S5=0.5750/S9=0.8219
+conformer_b2,filtered,0.6687500000000001,S1=0.6125/S5=0.6594/S9=0.7344
+conformer_b2,weighted,0.709375,S1=0.6656/S5=0.6719/S9=0.7906
+raw_patch_transformer,unfiltered,0.7052083333333332,S1=0.6875/S5=0.6344/S9=0.7937
+raw_patch_transformer,filtered,0.6854166666666667,S1=0.6312/S5=0.6750/S9=0.7500
+raw_patch_transformer,weighted,0.7125,S1=0.6906/S5=0.6562/S9=0.7906

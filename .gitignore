@@ -1,0 +1,41 @@
+# Datasets and archives
+datasets/
+datasets.zip
+
+# Python cache / env artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Model checkpoints and training artifacts
+*.pth
+*.pt
+*.tfevents.*
+baselines/models/
+baselines/models_loso/
+baselines/logs*/
+
+# Heavy raw online traces
+online_simulation/**/*weight_trace.csv
+online_simulation/**/*weight_round_summary.csv
+*.log
+
+# In-progress / non-paper online experiment outputs
+online_simulation/stage1_source_weight_bridge_full70/seed42_all_subjects_controls/
+online_simulation/stage1_source_weight_bridge_full70/seed43_all_subjects_controls/
+online_simulation/stage1_source_weight_bridge_full70/seed44_all_subjects_controls/
+online_simulation/_cuda_debug_*/
+online_simulation/_smoke_*/
+online_simulation/MI_Algorithm_Workbench/
+
+# Embedded reference repos
+external_refs/P7_EEGNet/EEGNet-pytorch-ref/
+external_refs/P7_EEGNet/arl-eegmodels/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

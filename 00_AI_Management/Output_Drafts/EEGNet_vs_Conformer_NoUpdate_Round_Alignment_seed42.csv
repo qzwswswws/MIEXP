@@ -1,0 +1,4 @@
+subject,pearson_r,mean_abs_gap,top10_low_overlap_count,top10_low_overlap_rounds,top15_low_overlap_count,top15_low_overlap_rounds,common_low_<=0.4_count,common_low_<=0.4_rounds,common_low_<=0.5_count,common_low_<=0.5_rounds
+1,0.6571,0.1,4,15 17 19 50,7,11 15 17 19 23 32 50,1,19,4,15 17 19 50
+5,0.5632,0.1478,6,2 3 6 8 10 40,7,2 3 6 8 10 23 40,7,2 3 6 8 10 23 40,9,2 3 6 8 10 23 40 45 58
+9,0.6509,0.1,6,2 3 9 11 20 22,8,2 3 9 10 11 12 20 22,2,11 22,5,3 9 11 20 22

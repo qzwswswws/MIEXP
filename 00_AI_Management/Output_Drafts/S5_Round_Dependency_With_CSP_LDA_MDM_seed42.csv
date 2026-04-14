@@ -1,0 +1,2 @@
+subject,n_strategies,avg_pairwise_round_corr,round_effect_eta2,strategy_effect_eta2,residual_eta2,mean_between_strategy_std,consensus_low_rounds_ge6_count,consensus_high_rounds_ge6_count,top10_low_recurrence_ge6_count,top10_low_recurrence_ge6_rounds
+5,9,0.6374,0.6535,0.0295,0.317,0.0991,11,21,8,2 3 6 8 10 57 59 62
