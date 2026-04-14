@@ -1,0 +1,13 @@
+pretrain_condition,target_subject,seed,strategy,n_rounds,mean_raw_acc,std_raw_acc,mean_abs_diff,meanacc_at_5,meanacc_at_10,meanacc_at_20,aulc10,aulc20,ttt_0p8,instability_6_20,tailacc_last10
+unweighted_source,1,42,pretrained_no_update,70,0.711429,0.15357,0.155072,0.82,0.81,0.69,0.811111,0.686842,2,0.221429,0.65
+unweighted_source,1,42,pretrained_upper_refit_no_ea,70,0.702857,0.14733,0.146377,0.82,0.83,0.7,0.833333,0.697368,3,0.214286,0.63
+weighted_source,1,42,pretrained_no_update,70,0.708571,0.152824,0.157971,0.82,0.81,0.685,0.811111,0.681579,2,0.207143,0.63
+weighted_source,1,42,pretrained_upper_refit_no_ea,70,0.685714,0.150509,0.136232,0.8,0.83,0.695,0.827778,0.689474,1,0.185714,0.59
+unweighted_source,5,42,pretrained_no_update,70,0.617143,0.191961,0.218841,0.54,0.5,0.52,0.5,0.513158,16,0.2,0.55
+unweighted_source,5,42,pretrained_upper_refit_no_ea,70,0.701429,0.168602,0.16087,0.56,0.53,0.62,0.527778,0.615789,7,0.192857,0.64
+weighted_source,5,42,pretrained_no_update,70,0.631429,0.190145,0.207246,0.54,0.5,0.53,0.5,0.523684,16,0.2,0.55
+weighted_source,5,42,pretrained_upper_refit_no_ea,70,0.714286,0.161498,0.146377,0.56,0.57,0.655,0.561111,0.655263,7,0.142857,0.65
+unweighted_source,9,42,pretrained_no_update,70,0.755714,0.149891,0.136232,0.6,0.61,0.64,0.594444,0.639474,1,0.135714,0.84
+unweighted_source,9,42,pretrained_upper_refit_no_ea,70,0.755714,0.154583,0.153623,0.58,0.65,0.655,0.633333,0.655263,6,0.2,0.79
+weighted_source,9,42,pretrained_no_update,70,0.762857,0.144589,0.128986,0.6,0.65,0.64,0.638889,0.642105,8,0.171429,0.81
+weighted_source,9,42,pretrained_upper_refit_no_ea,70,0.76,0.154365,0.142029,0.64,0.68,0.635,0.677778,0.639474,6,0.192857,0.79

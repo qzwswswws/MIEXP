@@ -1,0 +1,92 @@
+# Stage1 Source-Weight Bridge
+
+Comparison: original source pretraining vs classical-probe weighted source pretraining, then the same stage1 pseudo-online protocol.
+
+## Source pretraining
+
+| pretrain_condition  | exclude_subject | seed | weighted | train_trials | downweighted_trials | effective_weight_sum | best_val_acc | source_e_acc | elapsed_sec | weight_decay | weights_path                                                                                                                                                                               | source_weight_csv                                                                                                                                                   |
+| ------------------- | --------------- | ---- | -------- | ------------ | ------------------- | -------------------- | ------------ | ------------ | ----------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| unweighted_source   | 1               | 44   | 0        | 3280         | 0                   | 3280.0               | 0.72561      | 0.751587     | 11.788      | 0.0          | /home/woqiu/下载/git/MI_Algorithm_Workbench/online_simulation/stage1_source_weight_bridge_early20/seed44_s1_s5_s9_controls/sub1/unweighted_source/loso_exclude_sub1_unweighted_source.pt     |                                                                                                                                                                     |
+| weighted_source     | 1               | 44   | 1        | 3280         | 615                 | 2874.299805          | 0.737805     | 0.755556     | 12.953      | 0.0          | /home/woqiu/下载/git/MI_Algorithm_Workbench/online_simulation/stage1_source_weight_bridge_early20/seed44_s1_s5_s9_controls/sub1/weighted_source/loso_exclude_sub1_weighted_source.pt         | /home/woqiu/下载/git/MI_Algorithm_Workbench/online_simulation/stage1_source_weight_bridge_early20/seed44_s1_s5_s9_controls/sub1/sub1_weighted_trial_scores.csv        |
+| random_source       | 1               | 44   | 1        | 3280         | 615                 | 2874.299805          | 0.728659     | 0.750397     | 12.197      | 0.0          | /home/woqiu/下载/git/MI_Algorithm_Workbench/online_simulation/stage1_source_weight_bridge_early20/seed44_s1_s5_s9_controls/sub1/random_source/loso_exclude_sub1_random_source.pt             | /home/woqiu/下载/git/MI_Algorithm_Workbench/online_simulation/stage1_source_weight_bridge_early20/seed44_s1_s5_s9_controls/sub1/sub1_random_weighted_trial_scores.csv |
+| weight_decay_source | 1               | 44   | 0        | 3280         | 0                   | 3280.0               | 0.731707     | 0.760317     | 12.387      | 0.001        | /home/woqiu/下载/git/MI_Algorithm_Workbench/online_simulation/stage1_source_weight_bridge_early20/seed44_s1_s5_s9_controls/sub1/weight_decay_source/loso_exclude_sub1_weight_decay_source.pt |                                                                                                                                                                     |
+| unweighted_source   | 5               | 44   | 0        | 3260         | 0                   | 3260.0               | 0.720859     | 0.738889     | 11.725      | 0.0          | /home/woqiu/下载/git/MI_Algorithm_Workbench/online_simulation/stage1_source_weight_bridge_early20/seed44_s1_s5_s9_controls/sub5/unweighted_source/loso_exclude_sub5_unweighted_source.pt     |                                                                                                                                                                     |
+| weighted_source     | 5               | 44   | 1        | 3260         | 617                 | 2868.799805          | 0.726994     | 0.745238     | 11.964      | 0.0          | /home/woqiu/下载/git/MI_Algorithm_Workbench/online_simulation/stage1_source_weight_bridge_early20/seed44_s1_s5_s9_controls/sub5/weighted_source/loso_exclude_sub5_weighted_source.pt         | /home/woqiu/下载/git/MI_Algorithm_Workbench/online_simulation/stage1_source_weight_bridge_early20/seed44_s1_s5_s9_controls/sub5/sub5_weighted_trial_scores.csv        |
+| random_source       | 5               | 44   | 1        | 3260         | 617                 | 2868.799805          | 0.723926     | 0.74246      | 11.683      | 0.0          | /home/woqiu/下载/git/MI_Algorithm_Workbench/online_simulation/stage1_source_weight_bridge_early20/seed44_s1_s5_s9_controls/sub5/random_source/loso_exclude_sub5_random_source.pt             | /home/woqiu/下载/git/MI_Algorithm_Workbench/online_simulation/stage1_source_weight_bridge_early20/seed44_s1_s5_s9_controls/sub5/sub5_random_weighted_trial_scores.csv |
+| weight_decay_source | 5               | 44   | 0        | 3260         | 0                   | 3260.0               | 0.720859     | 0.741667     | 12.045      | 0.001        | /home/woqiu/下载/git/MI_Algorithm_Workbench/online_simulation/stage1_source_weight_bridge_early20/seed44_s1_s5_s9_controls/sub5/weight_decay_source/loso_exclude_sub5_weight_decay_source.pt |                                                                                                                                                                     |
+| unweighted_source   | 9               | 44   | 0        | 3280         | 0                   | 3280.0               | 0.728659     | 0.731349     | 11.999      | 0.0          | /home/woqiu/下载/git/MI_Algorithm_Workbench/online_simulation/stage1_source_weight_bridge_early20/seed44_s1_s5_s9_controls/sub9/unweighted_source/loso_exclude_sub9_unweighted_source.pt     |                                                                                                                                                                     |
+| weighted_source     | 9               | 44   | 1        | 3280         | 626                 | 2894.299805          | 0.737805     | 0.730952     | 12.14       | 0.0          | /home/woqiu/下载/git/MI_Algorithm_Workbench/online_simulation/stage1_source_weight_bridge_early20/seed44_s1_s5_s9_controls/sub9/weighted_source/loso_exclude_sub9_weighted_source.pt         | /home/woqiu/下载/git/MI_Algorithm_Workbench/online_simulation/stage1_source_weight_bridge_early20/seed44_s1_s5_s9_controls/sub9/sub9_weighted_trial_scores.csv        |
+| random_source       | 9               | 44   | 1        | 3280         | 626                 | 2894.299805          | 0.731707     | 0.732143     | 12.134      | 0.0          | /home/woqiu/下载/git/MI_Algorithm_Workbench/online_simulation/stage1_source_weight_bridge_early20/seed44_s1_s5_s9_controls/sub9/random_source/loso_exclude_sub9_random_source.pt             | /home/woqiu/下载/git/MI_Algorithm_Workbench/online_simulation/stage1_source_weight_bridge_early20/seed44_s1_s5_s9_controls/sub9/sub9_random_weighted_trial_scores.csv |
+| weight_decay_source | 9               | 44   | 0        | 3280         | 0                   | 3280.0               | 0.731707     | 0.732937     | 12.058      | 0.001        | /home/woqiu/下载/git/MI_Algorithm_Workbench/online_simulation/stage1_source_weight_bridge_early20/seed44_s1_s5_s9_controls/sub9/weight_decay_source/loso_exclude_sub9_weight_decay_source.pt |                                                                                                                                                                     |
+
+## Stage1 summary
+
+| pretrain_condition  | target_subject | seed | strategy                     | meanacc_at_10 | aulc10   | aulc20   | ttt_0p8 | instability_6_20 | tailacc_last10 |
+| ------------------- | -------------- | ---- | ---------------------------- | ------------- | -------- | -------- | ------- | ---------------- | -------------- |
+| unweighted_source   | 1              | 44   | pretrained_no_update         | 0.81          | 0.811111 | 0.668421 | 2       | 0.2              | 0.53           |
+| unweighted_source   | 1              | 44   | pretrained_upper_refit_no_ea | 0.83          | 0.827778 | 0.678947 | 1       | 0.207143         | 0.54           |
+| weighted_source     | 1              | 44   | pretrained_no_update         | 0.84          | 0.838889 | 0.689474 | 1       | 0.228571         | 0.55           |
+| weighted_source     | 1              | 44   | pretrained_upper_refit_no_ea | 0.83          | 0.827778 | 0.673684 | 1       | 0.185714         | 0.53           |
+| random_source       | 1              | 44   | pretrained_no_update         | 0.81          | 0.811111 | 0.668421 | 2       | 0.2              | 0.53           |
+| random_source       | 1              | 44   | pretrained_upper_refit_no_ea | 0.84          | 0.838889 | 0.684211 | 1       | 0.228571         | 0.54           |
+| weight_decay_source | 1              | 44   | pretrained_no_update         | 0.83          | 0.827778 | 0.689474 | 1       | 0.214286         | 0.56           |
+| weight_decay_source | 1              | 44   | pretrained_upper_refit_no_ea | 0.84          | 0.838889 | 0.684211 | 1       | 0.214286         | 0.54           |
+| unweighted_source   | 5              | 44   | pretrained_no_update         | 0.5           | 0.5      | 0.518421 | 16      | 0.2              | 0.55           |
+| unweighted_source   | 5              | 44   | pretrained_upper_refit_no_ea | 0.49          | 0.488889 | 0.578947 | 7       | 0.185714         | 0.67           |
+| weighted_source     | 5              | 44   | pretrained_no_update         | 0.51          | 0.511111 | 0.523684 | 16      | 0.171429         | 0.55           |
+| weighted_source     | 5              | 44   | pretrained_upper_refit_no_ea | 0.53          | 0.527778 | 0.618421 | 7       | 0.178571         | 0.71           |
+| random_source       | 5              | 44   | pretrained_no_update         | 0.51          | 0.511111 | 0.513158 | 16      | 0.185714         | 0.53           |
+| random_source       | 5              | 44   | pretrained_upper_refit_no_ea | 0.5           | 0.5      | 0.586842 | 7       | 0.192857         | 0.68           |
+| weight_decay_source | 5              | 44   | pretrained_no_update         | 0.52          | 0.522222 | 0.563158 | 4       | 0.178571         | 0.62           |
+| weight_decay_source | 5              | 44   | pretrained_upper_refit_no_ea | 0.49          | 0.494444 | 0.586842 | 7       | 0.25             | 0.69           |
+| unweighted_source   | 9              | 44   | pretrained_no_update         | 0.66          | 0.65     | 0.644737 | 1       | 0.164286         | 0.63           |
+| unweighted_source   | 9              | 44   | pretrained_upper_refit_no_ea | 0.64          | 0.633333 | 0.636842 | 8       | 0.121429         | 0.63           |
+| weighted_source     | 9              | 44   | pretrained_no_update         | 0.66          | 0.65     | 0.665789 | 1       | 0.157143         | 0.67           |
+| weighted_source     | 9              | 44   | pretrained_upper_refit_no_ea | 0.63          | 0.622222 | 0.644737 | 8       | 0.157143         | 0.65           |
+| random_source       | 9              | 44   | pretrained_no_update         | 0.66          | 0.65     | 0.644737 | 1       | 0.178571         | 0.63           |
+| random_source       | 9              | 44   | pretrained_upper_refit_no_ea | 0.64          | 0.633333 | 0.647368 | 8       | 0.135714         | 0.65           |
+| weight_decay_source | 9              | 44   | pretrained_no_update         | 0.67          | 0.661111 | 0.660526 | 1       | 0.15             | 0.65           |
+| weight_decay_source | 9              | 44   | pretrained_upper_refit_no_ea | 0.62          | 0.611111 | 0.636842 | 8       | 0.121429         | 0.65           |
+
+## Mean across subjects
+
+| strategy                     | pretrain_condition  | meanacc_at_10      | aulc10             | aulc20             | ttt_0p8           | instability_6_20    | tailacc_last10     |
+| ---------------------------- | ------------------- | ------------------ | ------------------ | ------------------ | ----------------- | ------------------- | ------------------ |
+| pretrained_no_update         | random_source       | 0.66               | 0.6574073333333333 | 0.608772           | 6.333333333333333 | 0.188095            | 0.5633333333333334 |
+| pretrained_no_update         | unweighted_source   | 0.6566666666666667 | 0.6537036666666667 | 0.6105263333333334 | 6.333333333333333 | 0.18809533333333336 | 0.57               |
+| pretrained_no_update         | weight_decay_source | 0.6733333333333333 | 0.6703703333333334 | 0.6377193333333334 | 2.0               | 0.18095233333333335 | 0.61               |
+| pretrained_no_update         | weighted_source     | 0.6699999999999999 | 0.6666666666666666 | 0.6263156666666667 | 6.0               | 0.18571433333333331 | 0.59               |
+| pretrained_upper_refit_no_ea | random_source       | 0.66               | 0.6574073333333333 | 0.6394736666666666 | 5.333333333333333 | 0.18571400000000002 | 0.6233333333333334 |
+| pretrained_upper_refit_no_ea | unweighted_source   | 0.6533333333333333 | 0.65               | 0.6315786666666666 | 5.333333333333333 | 0.17142866666666667 | 0.6133333333333334 |
+| pretrained_upper_refit_no_ea | weight_decay_source | 0.65               | 0.648148           | 0.635965           | 5.333333333333333 | 0.19523833333333332 | 0.6266666666666666 |
+| pretrained_upper_refit_no_ea | weighted_source     | 0.6633333333333333 | 0.6592593333333333 | 0.645614           | 5.333333333333333 | 0.17380933333333334 | 0.63               |
+
+## Condition minus unweighted
+
+| target_subject | strategy                     | condition           | delta_meanacc10       | delta_aulc10          | delta_aulc20          | delta_ttt_0p8 | delta_instability_6_20 |
+| -------------- | ---------------------------- | ------------------- | --------------------- | --------------------- | --------------------- | ------------- | ---------------------- |
+| 1              | pretrained_no_update         | weighted_source     | 0.029999999999999916  | 0.02777799999999997   | 0.02105299999999999   | -1.0          | 0.028570999999999985   |
+| 1              | pretrained_upper_refit_no_ea | weighted_source     | 0.0                   | 0.0                   | -0.005263000000000018 | 0.0           | -0.021429000000000004  |
+| 5              | pretrained_no_update         | weighted_source     | 0.010000000000000009  | 0.011110999999999982  | 0.005263000000000018  | 0.0           | -0.028571000000000013  |
+| 5              | pretrained_upper_refit_no_ea | weighted_source     | 0.040000000000000036  | 0.03888899999999995   | 0.03947400000000001   | 0.0           | -0.007142999999999983  |
+| 9              | pretrained_no_update         | weighted_source     | 0.0                   | 0.0                   | 0.02105199999999996   | 0.0           | -0.007142999999999983  |
+| 9              | pretrained_upper_refit_no_ea | weighted_source     | -0.010000000000000009 | -0.011110999999999982 | 0.007894999999999985  | 0.0           | 0.03571400000000001    |
+| 1              | pretrained_no_update         | random_source       | 0.0                   | 0.0                   | 0.0                   | 0.0           | 0.0                    |
+| 1              | pretrained_upper_refit_no_ea | random_source       | 0.010000000000000009  | 0.011110999999999982  | 0.005264000000000046  | 0.0           | 0.021428000000000003   |
+| 5              | pretrained_no_update         | random_source       | 0.010000000000000009  | 0.011110999999999982  | -0.005263000000000018 | 0.0           | -0.014286000000000021  |
+| 5              | pretrained_upper_refit_no_ea | random_source       | 0.010000000000000009  | 0.011110999999999982  | 0.007894999999999985  | 0.0           | 0.0071430000000000105  |
+| 9              | pretrained_no_update         | random_source       | 0.0                   | 0.0                   | 0.0                   | 0.0           | 0.01428500000000002    |
+| 9              | pretrained_upper_refit_no_ea | random_source       | 0.0                   | 0.0                   | 0.010526000000000035  | 0.0           | 0.014285000000000006   |
+| 1              | pretrained_no_update         | weight_decay_source | 0.019999999999999907  | 0.016666999999999987  | 0.02105299999999999   | -1.0          | 0.014285999999999993   |
+| 1              | pretrained_upper_refit_no_ea | weight_decay_source | 0.010000000000000009  | 0.011110999999999982  | 0.005264000000000046  | 0.0           | 0.0071430000000000105  |
+| 5              | pretrained_no_update         | weight_decay_source | 0.020000000000000018  | 0.022221999999999964  | 0.04473700000000003   | -12.0         | -0.021429000000000004  |
+| 5              | pretrained_upper_refit_no_ea | weight_decay_source | 0.0                   | 0.005554999999999977  | 0.007894999999999985  | 0.0           | 0.06428600000000001    |
+| 9              | pretrained_no_update         | weight_decay_source | 0.010000000000000009  | 0.011110999999999982  | 0.015788999999999942  | 0.0           | -0.014285999999999993  |
+| 9              | pretrained_upper_refit_no_ea | weight_decay_source | -0.020000000000000018 | -0.022222000000000075 | 0.0                   | 0.0           | 0.0                    |
+
+## Artifacts
+
+- Summary CSV: `/home/woqiu/下载/git/MI_Algorithm_Workbench/online_simulation/stage1_source_weight_bridge_early20/seed44_s1_s5_s9_controls/stage1_source_weight_bridge_summary.csv`
+- Rounds CSV: `/home/woqiu/下载/git/MI_Algorithm_Workbench/online_simulation/stage1_source_weight_bridge_early20/seed44_s1_s5_s9_controls/stage1_source_weight_bridge_rounds.csv`
+- Pretrain CSV: `/home/woqiu/下载/git/MI_Algorithm_Workbench/online_simulation/stage1_source_weight_bridge_early20/seed44_s1_s5_s9_controls/stage1_source_weight_bridge_pretrain.csv`
+- Plot: `/home/woqiu/下载/git/MI_Algorithm_Workbench/online_simulation/stage1_source_weight_bridge_early20/seed44_s1_s5_s9_controls/stage1_source_weight_bridge_metrics.png`

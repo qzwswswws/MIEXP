@@ -1,0 +1,2 @@
+exclude_subject,seed,weighted,train_trials,downweighted_trials,effective_weight_sum,best_val_acc,source_e_acc,elapsed_sec,weights_path,source_weight_csv
+1,42,0,3280,0,3280.000000,0.719512,0.755159,153.143,/home/woqiu/下载/git/MI_Algorithm_Workbench/online_simulation/stage1_source_weight_bridge/seed42_s1_s5_s9_main/sub1/unweighted_source/loso_exclude_sub1_unweighted_source.pt,
