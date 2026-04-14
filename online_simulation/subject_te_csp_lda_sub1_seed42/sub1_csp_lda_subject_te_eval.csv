@@ -1,0 +1,2 @@
+subject,method,protocol,train_trials,test_trials,test_acc
+1,csp_lda,same_subject_T_to_E,400,320,0.596875

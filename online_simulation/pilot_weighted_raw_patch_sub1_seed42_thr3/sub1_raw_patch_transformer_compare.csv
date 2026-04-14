@@ -1,0 +1,4 @@
+model,setting,target_subject,test_acc,best_val_acc,train_trials,effective_weight_sum
+raw_patch_transformer,unfiltered,1,0.6875,0.6341463414634146,3280,3280.0
+raw_patch_transformer,filtered,1,0.571875,0.7636363636363637,2744,2744.0
+raw_patch_transformer,weighted,1,0.6,0.6189024390243902,3280,2874.2998046875

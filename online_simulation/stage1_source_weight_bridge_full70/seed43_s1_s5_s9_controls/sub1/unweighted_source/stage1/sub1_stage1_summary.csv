@@ -1,0 +1,2 @@
+target_subject,seed,strategy,n_rounds,mean_raw_acc,std_raw_acc,mean_abs_diff,meanacc_at_5,meanacc_at_10,meanacc_at_20,aulc10,aulc20,ttt_0p8,instability_6_20,tailacc_last10
+1,43,pretrained_upper_refit_no_ea,70,0.712857,0.146308,0.149275,0.780000,0.810000,0.685000,0.811111,0.681579,3,0.200000,0.660000

@@ -1,0 +1,1249 @@
+experiment,experiment_label,target_subject,seed,model,variant,round,round_trials,round_accuracy,round_high_conf_error_rate,round_nll,round_brier
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,1,10,0.7,0.2,0.984443648654679,0.25489380340900675
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,2,10,0.7,0.3,1.2413984918493652,0.2888949447053566
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,3,10,0.2,0.8,3.376213733794949,0.7668247568679378
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,4,10,0.6,0.4,1.7733702384906251,0.39124240817129463
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,5,10,0.6,0.4,1.6056524820215838,0.37504198836534564
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,6,10,0.7,0.3,1.2009217544840147,0.28956208026538893
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,7,10,0.7,0.3,1.1615167961385178,0.2796164678064373
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,8,10,0.5,0.5,1.5803678060049946,0.45308451860081994
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,9,10,0.8,0.2,0.7046360688660085,0.18163376241246942
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,10,10,0.7,0.3,1.3967631051276554,0.3110530075653303
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,11,10,0.6,0.4,1.7538397803737198,0.389522344187023
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,12,10,0.5,0.5,2.275561521908755,0.48878229742398566
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,13,10,0.8,0.2,1.0008416530960735,0.2183227901976644
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,14,10,0.5,0.5,1.7263097545668564,0.4588423391300605
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,15,10,0.7,0.3,1.0149246293294731,0.25854628641522776
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,16,10,0.7,0.3,0.9619430975878404,0.2622577035405591
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,17,10,0.5,0.4,1.2667398535824452,0.392237129005633
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,18,10,0.9,0.1,0.5008581032057562,0.09946602991531268
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,19,10,0.7,0.2,0.8328749224888959,0.22344859234984096
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,20,10,0.6,0.4,1.7738513612996674,0.3882316185144064
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,21,10,0.6,0.4,1.4981296847842451,0.3774304846676798
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,22,10,0.7,0.3,0.8810093743790249,0.24180295308326566
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,23,10,0.7,0.3,1.3806840700239424,0.29685935383632633
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,24,10,0.3,0.6,2.3359916247165273,0.6077237193981541
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,25,10,0.8,0.2,0.9624052119794705,0.19669887015553372
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,26,10,0.5,0.4,1.639657909120436,0.41396952363731254
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,27,10,0.7,0.3,1.1665910855707182,0.2789676345111415
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,28,10,0.4,0.5,2.3065489212806076,0.516934692677387
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,29,10,0.6,0.4,1.9469611158111948,0.40617027840451625
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,30,10,0.8,0.2,1.0956609922855567,0.22788706335667622
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,31,10,0.5,0.5,2.4685433051461887,0.4925437810309291
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,filtered,32,10,0.3,0.5,1.9655852636004643,0.5390795054519755
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,1,10,0.7,0.0,0.46014427664510504,0.16123027911153076
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,2,10,0.7,0.3,0.5757747791876283,0.20503235387759872
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,3,10,0.2,0.1,1.1205548259451557,0.437612191730294
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,4,10,0.6,0.2,0.7950366246730503,0.28063407765009596
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,5,10,0.6,0.3,0.8051318175107859,0.2776998940874753
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,6,10,0.6,0.0,0.5325571247942835,0.19578175478863052
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,7,10,0.7,0.1,0.6120936371740439,0.21201433931391725
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,8,10,0.8,0.0,0.4190273451017964,0.134755090639121
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,9,10,0.9,0.1,0.4085183690522768,0.12215096870306079
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,10,10,0.7,0.1,0.6810273337885315,0.24103871809910077
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,11,10,0.6,0.2,0.6685791233582713,0.24192890122476732
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,12,10,0.5,0.3,1.0328405913121013,0.3670297919533236
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,13,10,0.8,0.0,0.5032259568912688,0.16905533822368057
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,14,10,0.5,0.2,0.8358035392818548,0.3087227949567124
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,15,10,0.8,0.1,0.4611602545659058,0.13922021812843122
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,16,10,0.8,0.1,0.5017035333211556,0.16782376418509098
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,17,10,0.5,0.0,0.5790385263756265,0.20919793514953716
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,18,10,0.8,0.1,0.4895425832144788,0.15366267392077876
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,19,10,0.7,0.1,0.6109807648280592,0.19409265309420648
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,20,10,0.7,0.2,0.7554075245854557,0.25378158832148356
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,21,10,0.6,0.0,0.6439288886982488,0.2382469848947256
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,22,10,0.7,0.1,0.5520039682298117,0.19203679086153316
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,23,10,0.6,0.2,0.6823679990283551,0.24123052804051123
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,24,10,0.4,0.2,1.031224295891062,0.3712279734532376
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,25,10,0.8,0.2,0.5087785037570519,0.16440180141202845
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,26,10,0.6,0.3,0.900870713121475,0.3223758725171975
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,27,10,0.8,0.1,0.5930939019122605,0.19742550839481
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,28,10,0.5,0.4,1.0935215775449927,0.3781196003096155
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,29,10,0.5,0.3,0.9989130802961759,0.3361487780316724
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,30,10,0.7,0.2,0.8444121763438858,0.28242234125082943
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,31,10,0.5,0.4,1.2061180127613702,0.39918329497338867
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,unfiltered,32,10,0.5,0.4,0.9675669734028132,0.3549761152820035
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,1,10,0.7,0.0,0.4579820082209463,0.1598392743564922
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,2,10,0.7,0.1,0.5739676099975782,0.2045629596237891
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,3,10,0.5,0.1,0.8429654509985323,0.298526107310761
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,4,10,0.6,0.1,0.7772175057824485,0.26736664172001345
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,5,10,0.7,0.2,0.6217051033426599,0.22009813970305317
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,6,10,0.8,0.0,0.3565488899187753,0.11853058808313936
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,7,10,0.7,0.1,0.6028454570280417,0.21001673354336536
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,8,10,0.9,0.0,0.3183220331188431,0.09139281491143578
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,9,10,0.9,0.1,0.3878523768050855,0.11472828461510239
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,10,10,0.7,0.1,0.594054268513999,0.19860531569264106
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,11,10,0.6,0.1,0.7422734770235196,0.2633754882751111
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,12,10,0.5,0.5,1.1559735834773408,0.39442247667202873
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,13,10,0.8,0.0,0.39849888331414834,0.1298614631181404
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,14,10,0.7,0.1,0.6693210459823553,0.22142977813204343
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,15,10,0.9,0.1,0.4541381321365635,0.13182201860211307
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,16,10,0.7,0.0,0.46449985905988456,0.15926690509483732
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,17,10,0.5,0.0,0.6378335868456967,0.2402392601786687
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,18,10,0.8,0.1,0.4279123672319571,0.13156226048684855
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,19,10,0.8,0.1,0.5497348103480977,0.17413314991613957
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,20,10,0.6,0.2,0.8295563454888442,0.2739248434337479
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,21,10,0.6,0.2,0.6210419250242205,0.22777537271187098
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,22,10,0.7,0.1,0.5239725839832472,0.1768367459315216
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,23,10,0.6,0.3,0.7946205584005582,0.2768131395895471
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,24,10,0.6,0.2,0.9698944378536106,0.3285137254320062
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,25,10,0.8,0.2,0.525720143592948,0.168307208985547
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,26,10,0.6,0.3,0.7842278546362952,0.26689772508032145
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,27,10,0.7,0.2,0.6926573899781305,0.22458029961553141
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,28,10,0.6,0.4,1.1608024238694798,0.3746237267361467
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,29,10,0.5,0.3,1.0961543753718546,0.3519332722477033
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,30,10,0.5,0.2,0.9320284399849715,0.3059706856769092
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,31,10,0.5,0.5,1.311531318871625,0.41801305344606676
+classic_probe_loso,Classic probe LOSO,1,42,conformer_b2,weighted,32,10,0.5,0.2,0.817028426994106,0.3059663085356151
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,1,10,0.7,0.0,0.480982640253181,0.15510208663824704
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,2,10,0.7,0.0,0.47054767042272694,0.15182821698951376
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,3,10,0.2,0.0,0.9756337820721743,0.38452012862346785
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,4,10,0.5,0.1,0.7119696057061367,0.2593118079662595
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,5,10,0.6,0.0,0.5949120400670572,0.21415535580821682
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,6,10,0.6,0.0,0.4733994027593017,0.15376431595316417
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,7,10,0.6,0.1,0.6072704809457872,0.2194301342189254
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,8,10,0.5,0.0,0.5531532014910777,0.19140050126378247
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,9,10,0.9,0.0,0.3971059982825139,0.11862623669626526
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,10,10,0.5,0.0,0.6508178361476749,0.2350600099091956
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,11,10,0.5,0.0,0.7110865511472506,0.2601936366388089
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,12,10,0.5,0.1,0.816415023720705,0.3046980236680929
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,13,10,0.7,0.0,0.49563656845221526,0.1713367892533377
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,14,10,0.5,0.1,0.7285129184667969,0.2670527921277959
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,15,10,0.9,0.0,0.43626731185377265,0.13704435761757225
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,16,10,0.7,0.0,0.4775731573949848,0.16704680949796052
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,17,10,0.5,0.0,0.597957452500683,0.21405373542294442
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,18,10,0.7,0.1,0.5443461622757084,0.18160430698225655
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,19,10,0.6,0.0,0.5986801162110337,0.2064538362890093
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,20,10,0.7,0.1,0.6598026563391896,0.23049156388723208
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,21,10,0.6,0.1,0.7164942227598026,0.2612807527587986
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,22,10,0.8,0.1,0.5645099411728748,0.1854941437041416
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,23,10,0.6,0.1,0.6760656359434848,0.23968070325613305
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,24,10,0.3,0.1,0.8815221442723914,0.33487827843671364
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,25,10,0.8,0.1,0.506892602468562,0.16229358730598567
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,26,10,0.4,0.0,0.8104633790669613,0.3039694272686684
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,27,10,0.5,0.1,0.6618067275264401,0.23584441865182787
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,28,10,0.5,0.3,1.0018201735935546,0.36541729717014704
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,29,10,0.6,0.2,0.7645105111067678,0.27510243908400184
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,30,10,0.6,0.1,0.713297967622266,0.2524667493734822
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,31,10,0.5,0.2,0.9622285829111051,0.3182529964790473
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,filtered,32,10,0.5,0.0,0.7674665463241597,0.2864023951722615
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,1,10,1.0,0.0,0.6172792413456698,0.21228538836938782
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,2,10,0.9,0.0,0.5841410678921652,0.19609808851315197
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,3,10,0.6,0.0,0.6700723862319752,0.2387709176807853
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,4,10,0.5,0.0,0.6564496341120324,0.23245467575358586
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,5,10,0.7,0.0,0.5810991262098191,0.19783852856534023
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,6,10,0.9,0.0,0.5812163378636942,0.19478150504960373
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,7,10,0.6,0.0,0.5626299139620703,0.18974314202202505
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,8,10,1.0,0.0,0.5424593905154078,0.17606254304625663
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,9,10,0.9,0.0,0.5682114511650401,0.1884928975041933
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,10,10,0.7,0.0,0.6130552130119056,0.21081386892875448
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,11,10,0.8,0.0,0.567831025210705,0.18900629373444
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,12,10,0.5,0.0,0.6654229524011797,0.23698497716630013
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,13,10,0.9,0.0,0.527368261584215,0.17040962059494572
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,14,10,0.9,0.0,0.5931424064080575,0.200587626416966
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,15,10,0.9,0.0,0.5689206502713481,0.19166569880801837
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,16,10,0.6,0.0,0.5528294311922617,0.18552143814211003
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,17,10,0.8,0.0,0.6128967669204537,0.21103842305024156
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,18,10,0.8,0.0,0.5171832674069232,0.16628279823540126
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,19,10,0.6,0.0,0.6145183448262004,0.2135433299923748
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,20,10,0.7,0.0,0.6859505311339708,0.24624214585357854
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,21,10,0.6,0.0,0.6243447594868602,0.21675072183927896
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,22,10,0.7,0.0,0.6678715307227214,0.2368522873197514
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,23,10,0.6,0.0,0.662883919486913,0.23525051948705036
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,24,10,0.9,0.0,0.5710618281356242,0.1920580130173251
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,25,10,0.8,0.0,0.5833870139243053,0.19638856825158754
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,26,10,0.8,0.0,0.5873605991016972,0.19874761649764247
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,27,10,0.7,0.0,0.615137795203913,0.21160010346872932
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,28,10,0.6,0.0,0.6460255317885816,0.22748652110038145
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,29,10,0.5,0.0,0.6966591798444723,0.2522794342452802
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,30,10,0.6,0.0,0.6963361957569509,0.25175922451726657
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,31,10,0.6,0.0,0.6619197690903847,0.23413992731067435
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,unfiltered,32,10,0.8,0.0,0.6249646882824352,0.21638169020543474
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,1,10,0.5,0.0,0.6547288914811686,0.23106943828770307
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,2,10,1.0,0.0,0.6120860684234068,0.20965851012379963
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,3,10,0.4,0.0,0.702402754895145,0.25458113439043295
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,4,10,0.6,0.0,0.6452215160839144,0.22658131170050844
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,5,10,0.6,0.0,0.6102214619317644,0.2114627303106528
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,6,10,0.9,0.0,0.6281419021621821,0.21764219204613683
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,7,10,0.7,0.0,0.5918304330487334,0.20243725569157775
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,8,10,0.9,0.0,0.5935464222407656,0.20082073013857907
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,9,10,0.9,0.0,0.557822072810651,0.18309248835503467
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,10,10,0.7,0.0,0.6124681652214226,0.21024599019262818
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,11,10,0.8,0.0,0.601423672378985,0.2048430647532528
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,12,10,0.6,0.0,0.7056536853259859,0.2559541434369631
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,13,10,0.7,0.0,0.5576740440016057,0.18513136018905504
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,14,10,0.8,0.0,0.614472037099346,0.21105014130724026
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,15,10,0.9,0.0,0.5663922125533117,0.18944002058899437
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,16,10,0.9,0.0,0.5501114185431332,0.18365012518347645
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,17,10,0.8,0.0,0.5998219041834552,0.20395184065654162
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,18,10,0.8,0.0,0.5740507653011027,0.1926642709548852
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,19,10,0.7,0.0,0.6252704056084404,0.21677196989674324
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,20,10,0.6,0.0,0.668803654384711,0.23783610438378705
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,21,10,0.6,0.0,0.6201106701283066,0.21441315331652372
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,22,10,0.6,0.0,0.6669805796219326,0.23678299922743537
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,23,10,0.5,0.0,0.684231580852966,0.24578498807467092
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,24,10,0.8,0.0,0.6098004680589019,0.21014029992872346
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,25,10,0.6,0.0,0.6210344833866336,0.21475236399253034
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,26,10,0.8,0.0,0.6095562452425646,0.20863022900809103
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,27,10,0.5,0.0,0.6560811269851914,0.23197624293958227
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,28,10,0.6,0.0,0.671277328105862,0.23909959756729435
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,29,10,0.5,0.0,0.6654680797779372,0.23710915111789133
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,30,10,0.7,0.0,0.6475698028220395,0.22781310789999054
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,31,10,0.7,0.0,0.637536482208181,0.22364891229654216
+classic_probe_loso,Classic probe LOSO,1,42,eegnet,weighted,32,10,0.6,0.0,0.6776257099133598,0.24233440076191837
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,1,10,0.6,0.4,2.055076058390177,0.3961295722122301
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,2,10,0.7,0.3,1.7479215595101614,0.3066358195717374
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,3,10,0.5,0.5,2.267222143125091,0.46412758150319033
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,4,10,0.6,0.3,1.257413026376446,0.33251439013854184
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,5,10,0.6,0.4,2.057001124188418,0.3895460020422651
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,6,10,0.8,0.1,0.7469626943558362,0.14549705118277556
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,7,10,0.6,0.4,1.991451851261559,0.3948604093004621
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,8,10,0.9,0.1,0.2716108304658321,0.08664950750685288
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,9,10,0.9,0.1,0.6991037972996583,0.10289827895621925
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,10,10,0.7,0.3,1.5179281336194161,0.2880546033152558
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,11,10,0.9,0.0,0.152121983358232,0.05063683540853434
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,12,10,0.5,0.5,2.0870205779586675,0.4804192590738975
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,13,10,0.9,0.1,0.25473562291489615,0.08761382966084963
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,14,10,0.8,0.2,1.0390381170498069,0.19726040788801616
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,15,10,0.8,0.2,1.201614496350794,0.20423243131260388
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,16,10,0.7,0.3,1.0883689390582787,0.26658827913230515
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,17,10,0.4,0.5,2.9711829236476683,0.5344251850280666
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,18,10,0.6,0.4,2.0466777620778207,0.3857850198221837
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,19,10,0.4,0.5,2.832468307436836,0.5303190781868014
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,20,10,0.6,0.4,1.9777265243149995,0.3880221401948667
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,21,10,0.5,0.4,2.8240088416241385,0.46169483910242376
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,22,10,0.5,0.5,2.4869418649597668,0.47017950984992185
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,23,10,0.4,0.5,2.631166789115484,0.5063315022173798
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,24,10,0.6,0.3,1.3926139256846362,0.33130094007421435
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,25,10,0.8,0.2,0.8157189652547092,0.19180172802489254
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,26,10,0.7,0.2,1.3076816558829212,0.26195619546790283
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,27,10,0.8,0.2,1.1284307536688525,0.22034546919209114
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,28,10,0.8,0.2,0.8989548474916453,0.1972937060617279
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,29,10,0.6,0.3,1.5816869043886408,0.34126265414178825
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,30,10,0.5,0.4,2.5043536208576485,0.46172156440511125
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,31,10,0.5,0.3,1.6064461684883231,0.3933533007611082
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,filtered,32,10,0.9,0.1,0.43017357756150815,0.09794983166967705
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,1,10,0.6,0.2,0.7610024957597415,0.26147814694661387
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,2,10,0.6,0.2,0.6561106466652744,0.23262286994211884
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,3,10,0.5,0.1,0.6980854266631025,0.2514265372006734
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,4,10,0.7,0.0,0.4388601535258351,0.14311721028881394
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,5,10,0.4,0.1,0.9687389481822202,0.36476549818659276
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,6,10,0.9,0.0,0.332252658543094,0.1010631780007079
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,7,10,0.8,0.0,0.5033850950441817,0.1693846942312844
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,8,10,0.4,0.0,0.8249875337418937,0.3193999129252728
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,9,10,0.6,0.1,0.68653637511807,0.25090223656693905
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,10,10,0.7,0.0,0.48603498972314424,0.16165116851526568
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,11,10,0.5,0.2,0.7907819510064669,0.28973070168810083
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,12,10,0.6,0.1,0.5890267050051702,0.20131065271691728
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,13,10,0.6,0.3,0.879186912940769,0.3194095798827442
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,14,10,0.7,0.1,0.5831218616787228,0.20203026163119103
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,15,10,0.7,0.0,0.4912257732964762,0.16887562634947503
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,16,10,0.8,0.1,0.42950898789831465,0.1337164426250006
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,17,10,0.6,0.3,0.8131749523513776,0.2764920180729797
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,18,10,0.4,0.4,1.1384726983378164,0.41271747571507744
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,19,10,0.4,0.4,1.1682702869340955,0.417216905540539
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,20,10,0.5,0.2,0.9101067446947615,0.3243346456745136
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,21,10,0.5,0.2,0.8817490186234946,0.32450907811221025
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,22,10,0.4,0.5,1.2233650344114555,0.44308604373118243
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,23,10,0.7,0.1,0.5534590804531103,0.17560245839950553
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,24,10,0.5,0.3,0.9123769128420474,0.3307832702661592
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,25,10,0.7,0.2,0.6363001250166909,0.22125351321655087
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,26,10,0.6,0.1,0.7328731760712969,0.26553477200157216
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,27,10,0.5,0.3,1.011896956332834,0.37215903150126195
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,28,10,0.5,0.2,0.8509648521535513,0.3110618051201694
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,29,10,0.6,0.2,0.8353639510567623,0.29426812115415324
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,30,10,0.5,0.2,0.9262697586036387,0.3157551563077504
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,31,10,0.4,0.4,1.0380474574273104,0.38243537278583595
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,unfiltered,32,10,0.5,0.3,0.787486626968463,0.2882982055792443
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,1,10,0.5,0.1,0.6449470529282904,0.23494448506113064
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,2,10,0.7,0.2,0.6289349265381541,0.2109730088354989
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,3,10,0.6,0.4,0.963158234039103,0.3253882446502015
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,4,10,0.9,0.0,0.39333527055305917,0.12804203258709257
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,5,10,0.5,0.3,1.0365786218109954,0.3684597796416934
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,6,10,0.9,0.0,0.26867693007950894,0.07823193123083494
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,7,10,0.9,0.0,0.301845245608312,0.0899216340474646
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,8,10,0.8,0.0,0.41815391595263957,0.13414147577113789
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,9,10,0.7,0.0,0.4673239884472509,0.16368102629197429
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,10,10,0.7,0.1,0.5352970360329717,0.18987507119849178
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,11,10,0.8,0.1,0.4553268992886383,0.14156175886761796
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,12,10,0.7,0.0,0.5636695073431603,0.20404812188540083
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,13,10,0.8,0.0,0.3493659299117874,0.11447832753223068
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,14,10,0.8,0.0,0.3632918923382231,0.12273402213620091
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,15,10,0.9,0.1,0.42804320892552516,0.127074384483373
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,16,10,0.9,0.0,0.27242436212729915,0.07850835909490919
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,17,10,0.4,0.2,1.0777385817073815,0.3799209082742312
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,18,10,0.5,0.3,1.1965944228140921,0.3964765292809558
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,19,10,0.5,0.4,1.1346221465992823,0.3935400079193272
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,20,10,0.6,0.2,0.8084501890871845,0.272529910958014
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,21,10,0.5,0.1,0.8541243465429298,0.2956836090096955
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,22,10,0.3,0.2,1.2295357251362007,0.42195711474491737
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,23,10,0.8,0.1,0.6452897699644902,0.20237421691725777
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,24,10,0.6,0.2,0.7840915202616459,0.2684668990719129
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,25,10,0.7,0.1,0.5262487757370435,0.18251056367293592
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,26,10,0.7,0.1,0.5135266863135282,0.17255514300093033
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,27,10,0.4,0.3,0.9351088918021272,0.34799102503572776
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,28,10,0.7,0.2,0.5924279980524456,0.2033544682046348
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,29,10,0.8,0.2,0.7446946211503181,0.2336205782484771
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,30,10,0.7,0.2,0.8229979498845121,0.24554934342246698
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,31,10,0.5,0.3,1.008858106178981,0.34589392691844784
+classic_probe_loso,Classic probe LOSO,5,42,conformer_b2,weighted,32,10,0.7,0.2,0.5535625727073066,0.19195431197148682
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,1,10,0.6,0.1,0.7228366972993221,0.2652932862939914
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,2,10,0.6,0.2,0.8143393145402691,0.2854782037679352
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,3,10,0.4,0.4,1.0752830926190247,0.39767713476114075
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,4,10,0.5,0.1,0.798686669753106,0.2965161229992982
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,5,10,0.6,0.3,0.8144242793124729,0.29464459154641043
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,6,10,0.3,0.1,1.026055494077257,0.39458821453409587
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,7,10,0.5,0.1,0.75353569623601,0.2803467873647919
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,8,10,0.8,0.0,0.3409581025260597,0.10826167710876974
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,9,10,0.6,0.1,0.6674614405443224,0.23700813205493132
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,10,10,0.5,0.2,0.8639742484360113,0.32078343477217414
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,11,10,0.6,0.0,0.5929417238846699,0.2141055065617136
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,12,10,0.4,0.0,0.8738107181474536,0.33718193031821075
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,13,10,0.8,0.0,0.469700933796262,0.15381959269358136
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,14,10,0.7,0.0,0.5159658478187852,0.18081512616582554
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,15,10,0.3,0.2,0.9516202048931953,0.36736608175920826
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,16,10,0.4,0.2,0.793411866006813,0.2991089909614753
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,17,10,0.3,0.2,1.121065852769229,0.4333519080334753
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,18,10,0.6,0.2,0.8426050394713617,0.3010919412697589
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,19,10,0.5,0.2,0.8988462192712102,0.33170461730760953
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,20,10,0.6,0.2,0.6981892045969571,0.2539932639406642
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,21,10,0.5,0.3,0.9471075832913074,0.3476239545644712
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,22,10,0.6,0.2,0.7995938110308882,0.2835086657117424
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,23,10,0.3,0.3,1.0907406082181932,0.42020100472036315
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,24,10,0.7,0.0,0.5087204690701084,0.17733159136149718
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,25,10,0.5,0.0,0.7814289077343954,0.292233268809204
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,26,10,0.5,0.2,0.9178225809350975,0.34488018544736293
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,27,10,0.6,0.0,0.688742867981889,0.2488255246226724
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,28,10,0.8,0.0,0.3902026247499231,0.12606320153704584
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,29,10,0.6,0.1,0.707958967203485,0.24770784090704628
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,30,10,0.5,0.1,0.7888293097820502,0.29682098882982944
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,31,10,0.5,0.1,0.8569696671663655,0.3139205925824175
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,filtered,32,10,0.6,0.1,0.624862682568067,0.22532538945168784
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,1,10,0.7,0.0,0.6482689881672603,0.22770780844408128
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,2,10,0.8,0.0,0.6218060109984193,0.21590506635449486
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,3,10,0.6,0.0,0.6705561567503364,0.23872403969911593
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,4,10,0.8,0.0,0.6143520804853471,0.21100268223716978
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,5,10,0.6,0.0,0.6378966094571225,0.22307262361828473
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,6,10,0.9,0.0,0.5454267197449779,0.17835003030117375
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,7,10,0.9,0.0,0.6100744299479389,0.2087431923385878
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,8,10,0.8,0.0,0.6711836702031688,0.23914470876856883
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,9,10,0.7,0.0,0.6124221534236189,0.2111247303202118
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,10,10,0.7,0.0,0.6250053823443606,0.21659841133957522
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,11,10,0.8,0.0,0.6084984710250346,0.2084684652231798
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,12,10,0.7,0.0,0.6192828709463483,0.2136593730546153
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,13,10,0.5,0.0,0.675588917857984,0.24132960427994918
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,14,10,0.8,0.0,0.5544629006336879,0.1822337069324242
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,15,10,0.7,0.0,0.5948689922656554,0.20210026869629055
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,16,10,0.8,0.0,0.5875736459511784,0.19783470149389384
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,17,10,0.4,0.0,0.7166403920428805,0.2614144210490216
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,18,10,0.4,0.0,0.7296383069370902,0.2667116586982715
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,19,10,0.5,0.0,0.7384609475359298,0.2721203024185632
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,20,10,0.6,0.0,0.6697690054692,0.2383794224139483
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,21,10,0.4,0.0,0.6728101431045483,0.23994360339595794
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,22,10,0.5,0.0,0.7568517997941514,0.2809424697794204
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,23,10,0.7,0.0,0.6403800637873281,0.22405493050544018
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,24,10,0.7,0.0,0.6785463466254603,0.242521676764128
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,25,10,0.8,0.0,0.5742696590739205,0.19212861013623167
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,26,10,0.4,0.0,0.6502281344801404,0.229644485379462
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,27,10,0.5,0.0,0.6434954136026977,0.22600994433721883
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,28,10,0.8,0.0,0.602468736082449,0.20605149287199054
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,29,10,0.7,0.0,0.6135247167955697,0.2117117170445409
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,30,10,0.6,0.0,0.722850934570746,0.25876071885774043
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,31,10,0.4,0.0,0.7526630102626097,0.2787742986529097
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,unfiltered,32,10,0.8,0.0,0.5789239642397872,0.1944991599771716
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,1,10,0.7,0.0,0.6845578103967667,0.24558445107050283
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,2,10,0.8,0.0,0.6326685965640204,0.22134497422416696
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,3,10,0.6,0.0,0.6944961958560307,0.25068889353797547
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,4,10,0.8,0.0,0.5925793650162701,0.2003764327868538
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,5,10,0.6,0.0,0.6423504212056311,0.225354097718479
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,6,10,0.9,0.0,0.5522186772752737,0.1810388146975555
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,7,10,1.0,0.0,0.6217617437627602,0.21442134814882188
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,8,10,0.8,0.0,0.5943145665131755,0.20103413246525514
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,9,10,0.7,0.0,0.6074475860608973,0.20859037596761354
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,10,10,0.9,0.0,0.6080528087588415,0.2079683151527263
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,11,10,0.9,0.0,0.6020900718790705,0.20497979350515103
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,12,10,0.5,0.0,0.6642251189183188,0.23577523004719164
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,13,10,0.7,0.0,0.6429227327324967,0.22539140311951736
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,14,10,0.8,0.0,0.571775686452882,0.19073750197891656
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,15,10,0.7,0.0,0.613049051202587,0.21070894617180452
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,16,10,0.9,0.0,0.5953139237331211,0.20142537122409748
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,17,10,0.3,0.0,0.7319117354043592,0.2691681889500163
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,18,10,0.6,0.0,0.71233580341367,0.2586379493389536
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,19,10,0.4,0.0,0.7166047254698658,0.2616247646905441
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,20,10,0.6,0.0,0.6516079823814686,0.2294545635378224
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,21,10,0.6,0.0,0.6767032203744557,0.24184867764348664
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,22,10,0.5,0.0,0.7245397443603188,0.2654792346196019
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,23,10,0.6,0.0,0.6747128325606956,0.24107355717918172
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,24,10,0.7,0.0,0.6334780021319727,0.22050693900933976
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,25,10,0.9,0.0,0.586177505777694,0.1974793772859093
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,26,10,0.7,0.0,0.6374376807171732,0.22294958757503033
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,27,10,0.7,0.0,0.6530470929493959,0.2301399901667366
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,28,10,0.8,0.0,0.5676725575376369,0.1891165072876562
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,29,10,0.5,0.0,0.6278080671166559,0.21832293707954148
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,30,10,0.6,0.0,0.7023334748823535,0.2527057993208149
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,31,10,0.5,0.0,0.7450412881440612,0.27538221756197423
+classic_probe_loso,Classic probe LOSO,5,42,eegnet,weighted,32,10,1.0,0.0,0.549015828493528,0.17965232133334075
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,1,10,1.0,0.0,0.10082246900690284,0.02768100152701065
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,2,10,0.7,0.1,0.4778006678566323,0.17206365598066226
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,3,10,0.8,0.1,0.5031659802457005,0.15310368449819176
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,4,10,0.6,0.4,1.4689974531938772,0.36590607430934907
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,5,10,0.8,0.2,0.7669417060484974,0.20008054457199798
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,6,10,1.0,0.0,0.038336089525269776,0.00484589320510107
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,7,10,0.9,0.0,0.18226802523847319,0.06453748785180373
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,8,10,0.8,0.2,0.7721257503635772,0.18526661571982891
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,9,10,0.8,0.0,0.24503595563323807,0.0905614108152242
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,10,10,0.8,0.2,0.9658809940300997,0.20285363799856446
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,11,10,0.8,0.1,0.6381906499508225,0.15535696297896812
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,12,10,0.8,0.1,0.3966706273963506,0.14077704041690559
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,13,10,0.8,0.2,0.7838214110492709,0.19154428675149546
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,14,10,0.8,0.0,0.3070492801032584,0.11376250071008812
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,15,10,0.6,0.3,1.620369453602405,0.35285087888117345
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,16,10,0.9,0.0,0.1682648059043677,0.05955501705682531
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,17,10,0.4,0.5,2.127618726825821,0.5174936223585691
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,18,10,0.7,0.3,1.2089284814171948,0.2886171980940354
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,19,10,0.8,0.1,0.4943657226052493,0.13410009914014198
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,20,10,0.3,0.6,2.3016855105188285,0.5700245323852039
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,21,10,0.7,0.3,0.9296039531944379,0.23498632058904834
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,22,10,0.6,0.2,0.7256629411906267,0.2748988386142182
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,23,10,0.8,0.2,1.0242506788643841,0.21274227906122328
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,24,10,1.0,0.0,0.09842424041136869,0.02651532045392744
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,25,10,0.7,0.2,1.0691424796595594,0.2601607006548262
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,26,10,0.6,0.3,1.025162804898436,0.3249004785805177
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,27,10,0.4,0.2,1.1692341804965392,0.35374232707489917
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,28,10,0.8,0.2,0.6200315371115883,0.18170406569868636
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,29,10,0.6,0.4,1.6475838694692508,0.36117052054228893
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,30,10,0.6,0.3,1.0906350664761033,0.29556996933749957
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,31,10,0.8,0.1,0.3523749256293671,0.11402847839037475
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,filtered,32,10,0.8,0.1,0.31837451437119924,0.1234350029872405
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,1,10,0.9,0.0,0.28997728629735,0.0822497951903877
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,2,10,0.8,0.0,0.4140545640503879,0.13530145698417645
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,3,10,0.6,0.0,0.45043679035131545,0.15211350879408658
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,4,10,0.8,0.1,0.5182855357877038,0.1756852873239778
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,5,10,0.9,0.0,0.3701629938515142,0.11170528008320346
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,6,10,0.9,0.0,0.2378427860280353,0.06485000512850496
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,7,10,0.9,0.1,0.28325030135344464,0.08317847345733434
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,8,10,0.9,0.0,0.29332457337881956,0.08322360092227839
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,9,10,0.9,0.0,0.2760112451573356,0.07421822725151295
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,10,10,0.8,0.1,0.46723978648456155,0.14469564700884754
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,11,10,0.8,0.0,0.418108069993486,0.1300390834992007
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,12,10,0.9,0.0,0.28163394708935546,0.076953847739198
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,13,10,1.0,0.0,0.18184878368376883,0.03755751158968383
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,14,10,0.9,0.0,0.30125189444099776,0.08982539075490739
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,15,10,0.7,0.0,0.4373077566716871,0.14772123408307483
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,16,10,0.9,0.0,0.2851037080432745,0.0822411621920239
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,17,10,0.8,0.0,0.48005867417645376,0.15759533264839362
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,18,10,0.8,0.0,0.48432877511634587,0.1645350152438525
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,19,10,0.9,0.1,0.3430020032286755,0.0967302316795017
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,20,10,0.5,0.2,0.8213829525534466,0.2967249881980025
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,21,10,0.8,0.2,0.5368951538177389,0.17918321582470628
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,22,10,0.6,0.1,0.6034707956915588,0.2115935381787141
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,23,10,0.9,0.1,0.44700205818181205,0.13683744013084911
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,24,10,0.9,0.0,0.286129191213253,0.07453631999199292
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,25,10,0.6,0.0,0.5258630972670727,0.1886442222081521
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,26,10,0.8,0.0,0.44216802507992686,0.14444953485287815
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,27,10,0.8,0.0,0.3762083058884171,0.12531289188767647
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,28,10,0.9,0.0,0.38770335344065177,0.11611646410004542
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,29,10,0.6,0.0,0.6043958077105993,0.21499270673635645
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,30,10,1.0,0.0,0.28923732583005995,0.0738674400775444
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,31,10,1.0,0.0,0.2340545353410866,0.05227272018892559
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,unfiltered,32,10,0.8,0.0,0.36054340359196363,0.11181687552397161
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,1,10,0.8,0.0,0.4861146197431818,0.16980029034562139
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,2,10,0.6,0.2,0.6489712107468412,0.2365114384289912
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,3,10,0.7,0.1,0.6124207794269508,0.21275884875966328
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,4,10,0.8,0.2,0.6302126721819385,0.1897722646550765
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,5,10,0.8,0.1,0.4661352278601646,0.15551892093527858
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,6,10,0.8,0.0,0.3315443449510528,0.11252920127556199
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,7,10,0.8,0.1,0.36875290413964534,0.11787630916396641
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,8,10,0.9,0.0,0.24681314202711965,0.06908499496025197
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,9,10,0.8,0.1,0.36377960227223916,0.11147469148067801
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,10,10,0.7,0.2,0.6949746357350682,0.22374493058793626
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,11,10,0.7,0.1,0.5590786750024984,0.1954104469397927
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,12,10,0.9,0.0,0.27073825291910575,0.08463639911276544
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,13,10,1.0,0.0,0.13810825042964867,0.02371453364410021
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,14,10,0.9,0.1,0.4036230250907062,0.11854278457181441
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,15,10,0.8,0.0,0.4101626262133342,0.13682331297293868
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,16,10,0.8,0.0,0.34734345308074277,0.1106765445587442
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,17,10,0.7,0.0,0.4456249353611021,0.1474985256732578
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,18,10,0.8,0.1,0.5525874831172637,0.18700250544755356
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,19,10,0.9,0.1,0.34117177267879445,0.09606695137258711
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,20,10,0.6,0.2,0.8371331458019103,0.2935062356825561
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,21,10,0.8,0.2,0.579591114684799,0.18542230688019368
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,22,10,0.6,0.2,0.8063540438136675,0.27924880398641727
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,23,10,0.7,0.0,0.44278996711868385,0.15463519621771055
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,24,10,0.7,0.1,0.5124172181133562,0.18732587460829458
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,25,10,0.8,0.2,0.5402733342549851,0.18143085202537892
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,26,10,1.0,0.0,0.20514328250594566,0.04425506777729364
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,27,10,1.0,0.0,0.1546841466449665,0.02812188066272985
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,28,10,0.6,0.0,0.4502909056425187,0.1569575494353134
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,29,10,0.7,0.1,0.6036611221138202,0.2095245696039887
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,30,10,0.9,0.0,0.2120421770774657,0.05315736505586923
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,31,10,0.9,0.0,0.2829158998069282,0.0832697673603346
+classic_probe_loso,Classic probe LOSO,9,42,conformer_b2,weighted,32,10,0.8,0.1,0.4526904949428682,0.1554552564796141
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,1,10,0.7,0.0,0.39233812657242995,0.12152456418444271
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,2,10,0.8,0.0,0.45392079939807833,0.14768222638455855
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,3,10,0.8,0.0,0.3925679580675065,0.12408906799010325
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,4,10,0.6,0.0,0.6693767662618448,0.24750675023313923
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,5,10,0.6,0.0,0.5668508210248054,0.2034471796937593
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,6,10,0.9,0.0,0.30951610241092453,0.08574902927488784
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,7,10,0.7,0.0,0.3747007229275202,0.13057097092048722
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,8,10,0.6,0.0,0.565629388822267,0.20113506192914307
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,9,10,0.7,0.0,0.36942512332169214,0.11768159985525802
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,10,10,0.7,0.0,0.48591158242995325,0.16464747878775368
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,11,10,0.7,0.0,0.4789721340030578,0.15702345559549308
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,12,10,0.7,0.0,0.5308889906268737,0.18748603941713
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,13,10,0.8,0.0,0.39304591612240003,0.13098893249527438
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,14,10,0.8,0.0,0.45379641053460523,0.15357964748343983
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,15,10,0.6,0.0,0.6839984932429193,0.2501888803046907
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,16,10,0.8,0.0,0.3865951033895706,0.12590123133538875
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,17,10,0.5,0.2,0.7980727655360227,0.29961547248591164
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,18,10,0.7,0.0,0.5719287308777419,0.19594749011068185
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,19,10,0.7,0.1,0.5506347254356532,0.18568159552968008
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,20,10,0.5,0.2,0.8441112166248121,0.3143177011250088
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,21,10,0.8,0.1,0.48204565792179366,0.16110481243128366
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,22,10,0.6,0.0,0.5878038299886059,0.2079262441447785
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,23,10,0.6,0.0,0.7298470102576713,0.2689072834223688
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,24,10,0.8,0.0,0.36159686958588566,0.10772517668748918
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,25,10,0.8,0.0,0.4655491093447955,0.1618343356890817
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,26,10,0.5,0.1,0.6848212854129943,0.2530842728024035
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,27,10,0.5,0.1,0.7055571535514881,0.274058822175796
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,28,10,0.8,0.0,0.498729268583234,0.17425096680757385
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,29,10,0.5,0.2,0.8815017188475774,0.3239815531306139
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,30,10,0.5,0.0,0.6364482162543275,0.23912232439540518
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,31,10,0.8,0.0,0.4006436591185638,0.1303026341848001
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,filtered,32,10,0.8,0.0,0.40051491457795574,0.13243118540011414
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,1,10,1.0,0.0,0.5472975301785515,0.17837483512553073
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,2,10,0.8,0.0,0.5998797680171937,0.20394852608843914
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,3,10,0.7,0.0,0.5749245867869869,0.19255519300766977
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,4,10,0.7,0.0,0.6016017314641492,0.20721640423102486
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,5,10,0.7,0.0,0.6204916612775783,0.21527073679997194
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,6,10,1.0,0.0,0.5227318415005888,0.16681210129291052
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,7,10,1.0,0.0,0.48814958027321315,0.1511580310051291
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,8,10,0.8,0.0,0.5772982212162331,0.1936834753751938
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,9,10,1.0,0.0,0.5490578674947474,0.1793464574183431
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,10,10,0.9,0.0,0.5789499857186389,0.1937606145025073
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,11,10,1.0,0.0,0.5776018737919851,0.19383049785435735
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,12,10,1.0,0.0,0.5379595456003785,0.17534754803386904
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,13,10,0.9,0.0,0.5021119253032038,0.1584015798901772
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,14,10,0.9,0.0,0.548641864515593,0.1797669926584455
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,15,10,0.8,0.0,0.6024298988521901,0.20536377630480693
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,16,10,0.9,0.0,0.5376182393790943,0.17415386463499688
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,17,10,0.7,0.0,0.645301671527173,0.22636602626597951
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,18,10,0.8,0.0,0.6067599995799052,0.20752360757831254
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,19,10,0.9,0.0,0.5709073540838727,0.18980305806079042
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,20,10,0.6,0.0,0.6780011331646503,0.2427757464292079
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,21,10,0.8,0.0,0.5706829673735306,0.1903634290671102
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,22,10,0.8,0.0,0.6187955812601587,0.21328465374585032
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,23,10,0.9,0.0,0.5851222615845235,0.19660948150734306
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,24,10,1.0,0.0,0.5513695754909487,0.18011290971187816
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,25,10,0.8,0.0,0.5559516169198031,0.18391765125971957
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,26,10,0.6,0.0,0.6129546281545312,0.21046251869272864
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,27,10,0.7,0.0,0.4646469235090088,0.1464573921363347
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,28,10,1.0,0.0,0.5375464607844227,0.17410246962455728
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,29,10,0.6,0.0,0.6513491177304334,0.229416545881079
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,30,10,1.0,0.0,0.564056119574701,0.18649230454979998
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,31,10,1.0,0.0,0.5053044359461505,0.15982684603647881
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,unfiltered,32,10,0.9,0.0,0.5554567201316273,0.18277750639273732
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,1,10,1.0,0.0,0.46221980103114263,0.14023721002557712
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,2,10,0.9,0.0,0.5266027680042259,0.17116453940497894
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,3,10,0.6,0.0,0.5120838510741804,0.17128756235567041
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,4,10,0.7,0.0,0.6054852550512686,0.21190373682030397
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,5,10,0.7,0.0,0.5778886077868901,0.19874734252648935
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,6,10,1.0,0.0,0.4432117467460587,0.13122645831880722
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,7,10,0.9,0.0,0.41766022876439424,0.1268028755595376
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,8,10,0.8,0.0,0.5099979845635959,0.1636346293746059
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,9,10,1.0,0.0,0.5043168495284238,0.1603458906993656
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,10,10,0.9,0.0,0.5094621523256098,0.16367889426320878
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,11,10,1.0,0.0,0.49194204694149013,0.15506860336862605
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,12,10,0.9,0.0,0.47925037255485464,0.15185315708404465
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,13,10,0.9,0.0,0.44900260119468693,0.13399564547436166
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,14,10,1.0,0.0,0.41110846305806836,0.11664277813352726
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,15,10,0.6,0.0,0.559471642517664,0.18643693547958218
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,16,10,0.9,0.0,0.4216621183236282,0.12304172702465403
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,17,10,0.7,0.0,0.5949535034242427,0.20244609848653444
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,18,10,0.7,0.0,0.5538502891177484,0.18361214307346166
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,19,10,0.8,0.0,0.5120859479899661,0.1647750112851461
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,20,10,0.4,0.0,0.632006305583002,0.22457613549500302
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,21,10,0.8,0.0,0.48594111075505336,0.15348408225537208
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,22,10,0.8,0.0,0.6027255546266899,0.2056161490205796
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,23,10,0.9,0.0,0.5467864011856999,0.17896891258134037
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,24,10,1.0,0.0,0.434917559749808,0.1268793906709182
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,25,10,0.7,0.0,0.4777937451942857,0.15284766299478728
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,26,10,0.8,0.0,0.5013562475173161,0.1603833102662047
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,27,10,0.8,0.0,0.4646159030971687,0.15945850869975986
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,28,10,1.0,0.0,0.46467385650861076,0.14223685629804453
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,29,10,0.6,0.0,0.6796590487042258,0.24424288823410753
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,30,10,1.0,0.0,0.5092200436864566,0.16278178657372502
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,31,10,0.9,0.0,0.41430085082841855,0.12378552617398046
+classic_probe_loso,Classic probe LOSO,9,42,eegnet,weighted,32,10,0.8,0.0,0.4782240330329559,0.14898207322017248
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,1,10,0.8,0.1,0.34826494242583955,0.11483543755677746
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,2,10,0.7,0.3,0.6586952895647253,0.2299457197303451
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,3,10,0.5,0.2,1.049355909047771,0.3601642039605776
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,4,10,0.6,0.4,1.0695108266349265,0.3333729374488964
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,5,10,0.6,0.3,1.0359925350740544,0.31309088477066205
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,6,10,0.9,0.1,0.3740253418637732,0.1257894015821536
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,7,10,0.6,0.2,0.7398572520993095,0.25211935376154304
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,8,10,0.8,0.0,0.311030101774633,0.10160065392146475
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,9,10,0.9,0.1,0.4358160791127557,0.11710202767532574
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,10,10,0.7,0.2,0.6715196135557726,0.21783413023971385
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,11,10,0.6,0.1,0.6121395283732689,0.2098474920013834
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,12,10,0.5,0.4,1.3502475946811388,0.41826077896167985
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,13,10,0.8,0.2,0.49320162412353036,0.16444378952781744
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,14,10,0.6,0.2,0.8190646336620542,0.26467301591593884
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,15,10,0.9,0.1,0.5139920944038839,0.1262837943137522
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,16,10,0.7,0.1,0.61532517413033,0.21535679658657267
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,17,10,0.6,0.1,0.6404394508354285,0.22150128079270068
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,18,10,0.9,0.1,0.49576937132906895,0.14964552319356128
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,19,10,0.7,0.1,0.702712059223147,0.20633898649966848
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,20,10,0.7,0.1,0.697995695800438,0.2029168258011313
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,21,10,0.6,0.3,0.8044096983757321,0.28615231697404325
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,22,10,0.7,0.2,0.6848617803248507,0.20772155288166375
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,23,10,0.8,0.0,0.4185685513657402,0.14510189048616678
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,24,10,0.6,0.3,1.075767532955355,0.3295695046621353
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,25,10,0.8,0.2,0.6627060112391876,0.18452424858869954
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,26,10,0.6,0.2,0.9491167555530978,0.3093183748774672
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,27,10,0.8,0.1,0.6247342367421903,0.17253233889224617
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,28,10,0.6,0.4,1.0987516376590336,0.3519271131224694
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,29,10,0.5,0.3,1.3648774715180314,0.39835097391547175
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,30,10,0.6,0.3,1.160972569889641,0.35587914067444715
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,31,10,0.5,0.4,1.365787299063185,0.40517017207553785
+protected_keep1,Protected source,1,42,conformer_b2,classic_weighted,32,10,0.6,0.4,1.0915566479736778,0.33618689317648276
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,1,10,0.9,0.0,0.3734300308728252,0.11982085040136456
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,2,10,0.7,0.2,0.5896134933917102,0.21037053191264912
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,3,10,0.4,0.1,1.0004812439439859,0.36644178525946913
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,4,10,0.6,0.2,0.7984075139401401,0.26849938415342633
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,5,10,0.7,0.3,0.7438819599415544,0.2560710123129938
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,6,10,0.9,0.0,0.30791405330942484,0.09958592667931063
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,7,10,0.6,0.1,0.5399444286746826,0.1966568445467482
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,8,10,0.9,0.0,0.3145847377298031,0.0921902002677204
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,9,10,0.9,0.1,0.40448858108084995,0.11545716345322102
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,10,10,0.7,0.2,0.6192086693267583,0.2013315464420673
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,11,10,0.6,0.1,0.5511711866301747,0.2031865418288425
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,12,10,0.5,0.4,1.190601509209193,0.39661374270300753
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,13,10,0.8,0.0,0.37571847510166273,0.1212576108494308
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,14,10,0.7,0.1,0.6499641573252297,0.20995323714020028
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,15,10,0.9,0.1,0.48236725751151965,0.13460222453225693
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,16,10,0.7,0.0,0.45499743381824986,0.15686378772495935
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,17,10,0.7,0.0,0.503931865714738,0.17170527746974742
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,18,10,0.8,0.1,0.47718265371948093,0.1547172219512864
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,19,10,0.7,0.1,0.5866634611966921,0.19120103975706598
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,20,10,0.7,0.2,0.746866164074701,0.23317747760875784
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,21,10,0.6,0.0,0.5510349138805319,0.19947434101814845
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,22,10,0.8,0.2,0.6019779037904038,0.19907240961788636
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,23,10,0.8,0.1,0.5226165300503608,0.1821980569501052
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,24,10,0.7,0.1,0.7513190720966971,0.24598075853020612
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,25,10,0.8,0.2,0.5046299638121798,0.1638508418854931
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,26,10,0.6,0.2,0.6722267478346378,0.22607807251318493
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,27,10,0.8,0.1,0.5940217926825951,0.1765337733671448
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,28,10,0.6,0.3,0.9168232174094673,0.3170578181522291
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,29,10,0.4,0.3,1.1770865747395862,0.393199778579573
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,30,10,0.5,0.2,0.9428861445735734,0.3105741782106672
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,31,10,0.5,0.3,1.1517353976058373,0.37714394685887126
+protected_keep1,Protected source,1,42,conformer_b2,pattern_helpful,32,10,0.7,0.2,0.724077707143902,0.25331026290666636
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,1,10,0.8,0.0,0.3549465282208546,0.10522304882585094
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,2,10,0.7,0.1,0.447538833209694,0.15647216735582314
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,3,10,0.7,0.1,0.5922307848436477,0.18885762905023679
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,4,10,0.6,0.2,0.8158156111669465,0.2801673833670712
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,5,10,0.7,0.2,0.6942905515785377,0.23346128072508449
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,6,10,0.9,0.0,0.27763299495757104,0.07705133167446294
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,7,10,0.7,0.1,0.5961147988250486,0.2116789834278729
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,8,10,1.0,0.0,0.23248046005402165,0.053643142848694515
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,9,10,0.8,0.1,0.4348972429143272,0.14118931137632193
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,10,10,0.8,0.1,0.4531813548211946,0.14476920464571502
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,11,10,0.9,0.1,0.35705268732375284,0.11224592968731584
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,12,10,0.5,0.3,0.9706120553758772,0.34785895225158925
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,13,10,0.8,0.0,0.3504661195035259,0.11082722388124895
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,14,10,0.8,0.1,0.5352494794837657,0.1672728347880708
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,15,10,0.9,0.1,0.4613915973350533,0.12237009588828969
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,16,10,0.7,0.0,0.5105137213200475,0.17974630506412834
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,17,10,0.9,0.0,0.43085361132761807,0.13734745963444367
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,18,10,0.8,0.0,0.38200313196367247,0.12611537300527148
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,19,10,0.5,0.2,0.8719809359845687,0.30254456966640364
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,20,10,0.9,0.1,0.5603356683536929,0.15669193980966398
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,21,10,0.6,0.0,0.5260931527044255,0.19360445759092076
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,22,10,0.8,0.2,0.6187791491928604,0.2043571157373683
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,23,10,0.8,0.0,0.34959312118182195,0.1087231076838723
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,24,10,0.6,0.2,0.7064428801833016,0.23615367115425512
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,25,10,0.8,0.2,0.5148478624792755,0.16538075035043426
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,26,10,0.8,0.1,0.5168631664878915,0.16849294778876878
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,27,10,0.8,0.1,0.5684219239280648,0.16123088511933337
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,28,10,0.6,0.2,0.643815446613489,0.22855476196770877
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,29,10,0.5,0.2,0.9974163231642257,0.31758170761630583
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,30,10,0.5,0.3,1.0070378062562777,0.3452894176195726
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,31,10,0.6,0.2,0.9899880596599754,0.31779402597190964
+protected_keep1,Protected source,1,42,conformer_b2,unweighted,32,10,0.6,0.3,0.8346587041658946,0.2870363181206381
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,1,10,0.6,0.0,0.5111975411204458,0.18673544501655037
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,2,10,0.7,0.2,0.630284142436156,0.21901531002129468
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,3,10,0.6,0.3,0.8673901244686671,0.299212034570601
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,4,10,0.8,0.0,0.34231069742928855,0.11141345908670845
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,5,10,0.6,0.3,0.986366621125035,0.3424711409980252
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,6,10,0.9,0.0,0.23816132218523914,0.06996549163899637
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,7,10,0.9,0.0,0.25283942878468085,0.0749287612455392
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,8,10,0.8,0.0,0.4156560972118353,0.13328514870651867
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,9,10,0.7,0.0,0.37376500567372234,0.13081978259692717
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,10,10,0.8,0.1,0.40791895494946234,0.13938018315002537
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,11,10,0.8,0.1,0.45737462891602154,0.14289193178224338
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,12,10,0.7,0.0,0.4319695598553922,0.14560290264617776
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,13,10,0.8,0.0,0.2625260106005572,0.07437680553612061
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,14,10,1.0,0.0,0.16090486613770555,0.03214075008943525
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,15,10,0.9,0.1,0.4532759721631846,0.12895585265809992
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,16,10,0.9,0.0,0.17234265544454946,0.04199757065413019
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,17,10,0.6,0.3,1.0331359480510476,0.3335339693274476
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,18,10,0.5,0.4,1.2634456127407327,0.40477073029512695
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,19,10,0.6,0.3,1.0238348635884649,0.3494144920824601
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,20,10,0.6,0.1,0.8109196994987704,0.27834713347096224
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,21,10,0.7,0.2,0.7848889946138904,0.25209893049763565
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,22,10,0.4,0.2,1.3064480401066212,0.4443476173084827
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,23,10,0.9,0.1,0.5448991087943782,0.1492305588610641
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,24,10,0.7,0.2,0.7920992572940981,0.25563560714792616
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,25,10,0.9,0.1,0.4105793773545831,0.13113069787862225
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,26,10,0.7,0.1,0.44782681106549466,0.1518326399106676
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,27,10,0.5,0.3,1.028450760466571,0.3634772436162847
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,28,10,0.7,0.1,0.6784487686464373,0.23071050040228208
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,29,10,0.5,0.2,0.9155764545586063,0.30330814335221723
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,30,10,0.8,0.2,0.7666597563125106,0.20554516343595183
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,31,10,0.5,0.3,0.9558829355560817,0.34429112646400306
+protected_keep1,Protected source,5,42,conformer_b2,classic_weighted,32,10,0.7,0.1,0.5226427167902609,0.17909672373016283
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,1,10,0.7,0.0,0.4804680120978574,0.16771475307003114
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,2,10,0.7,0.1,0.5550809939233738,0.1901167039971851
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,3,10,0.6,0.3,0.7641131283797037,0.26865167961573116
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,4,10,0.9,0.0,0.2822553349498003,0.08257671317337922
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,5,10,0.5,0.3,0.8745803167598674,0.3124225909395203
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,6,10,0.9,0.0,0.1942046850309345,0.04709999192022736
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,7,10,0.9,0.0,0.23888699786737627,0.06560268283871587
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,8,10,0.7,0.0,0.4849700337061956,0.16328307379014143
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,9,10,0.7,0.0,0.3453813999107852,0.11069143675960531
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,10,10,0.8,0.0,0.35829626276154275,0.11799784870750432
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,11,10,0.8,0.1,0.5236512689204297,0.17317291093639603
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,12,10,0.8,0.0,0.3643656656491766,0.11293690264119338
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,13,10,1.0,0.0,0.27687008295957477,0.07579885391303529
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,14,10,1.0,0.0,0.1941733755601299,0.04254287307881155
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,15,10,0.9,0.1,0.395579094615241,0.11665680412150423
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,16,10,0.9,0.0,0.20688569754508096,0.053072966336259506
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,17,10,0.7,0.3,0.8855368572865124,0.28115895130550994
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,18,10,0.4,0.5,1.2640297613749385,0.4255451542931684
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,19,10,0.6,0.4,1.0177971719395744,0.3413487662783231
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,20,10,0.6,0.1,0.8377173329973315,0.2961908117699811
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,21,10,0.6,0.2,0.7897137505008647,0.26792652867277134
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,22,10,0.4,0.3,1.2338206185416878,0.43170437768973385
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,23,10,0.8,0.1,0.5030010745449652,0.1485959171126922
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,24,10,0.7,0.3,0.8218696360416059,0.27303647283705834
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,25,10,0.9,0.1,0.4301696875037714,0.13452074810761586
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,26,10,0.7,0.1,0.5312092020428856,0.1905136552994286
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,27,10,0.5,0.4,1.1009351751540866,0.3899775045660407
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,28,10,0.6,0.2,0.7178696799017433,0.25369245366977455
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,29,10,0.5,0.2,0.8842728601678205,0.30577095438359325
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,30,10,0.7,0.2,0.7550224645446999,0.22029909756731686
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,31,10,0.5,0.3,0.9814789571917892,0.35301916167123204
+protected_keep1,Protected source,5,42,conformer_b2,pattern_helpful,32,10,0.7,0.2,0.5790194633501649,0.19987325650641613
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,1,10,0.8,0.1,0.5449407770039112,0.1829799750473658
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,2,10,0.8,0.1,0.4957061607880986,0.15952418382933273
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,3,10,0.7,0.1,0.5450373817807145,0.1887627105370797
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,4,10,0.9,0.0,0.2653653583762588,0.07271318346263911
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,5,10,0.5,0.2,0.7714399193905723,0.27121284796925765
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,6,10,1.0,0.0,0.15085820825341084,0.024657614188646405
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,7,10,0.8,0.0,0.28519968103446025,0.08598303843102346
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,8,10,0.5,0.1,0.7665630635881076,0.2838274475828804
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,9,10,0.8,0.1,0.41088815401928214,0.13038544496211313
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,10,10,1.0,0.0,0.24862525942528507,0.05927105728175064
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,11,10,0.6,0.1,0.6188748836068992,0.21703271553161807
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,12,10,0.9,0.1,0.3656145902439657,0.1036715837576055
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,13,10,0.7,0.0,0.4461332418093697,0.15356516721436822
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,14,10,0.8,0.0,0.31574142989725706,0.09157710918052679
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,15,10,0.9,0.0,0.21374009869876195,0.055208729130157064
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,16,10,0.9,0.0,0.2715210496378256,0.0785100413283284
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,17,10,0.7,0.3,0.831285144399061,0.262332308674758
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,18,10,0.4,0.4,1.2656768646968815,0.4205959122763332
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,19,10,0.6,0.4,0.9464637732325883,0.32610250716203576
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,20,10,0.5,0.3,0.9929325847534896,0.351282540120896
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,21,10,0.5,0.2,0.8416072134688036,0.303177346415922
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,22,10,0.4,0.5,1.3026445798418824,0.45172917255163914
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,23,10,0.8,0.1,0.5169277517627513,0.15983125005471707
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,24,10,0.4,0.3,1.0296720307275036,0.364237499197387
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,25,10,0.7,0.1,0.5114130385061247,0.1709476714164959
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,26,10,0.6,0.2,0.7322837503453858,0.26536402139277937
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,27,10,0.4,0.4,1.2243505658148557,0.43917699575476393
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,28,10,0.5,0.2,0.879742666563834,0.3118238213849877
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,29,10,0.5,0.3,1.0436508532636068,0.3627421890856989
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,30,10,0.7,0.2,0.8022678231372111,0.2593610599633525
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,31,10,0.5,0.3,0.9786138015146133,0.3455609630218537
+protected_keep1,Protected source,5,42,conformer_b2,unweighted,32,10,0.6,0.2,0.7721796050790874,0.2775274290299599
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,1,10,0.9,0.0,0.19575952717285744,0.05684054926500739
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,2,10,1.0,0.0,0.1657957203671849,0.03792003054893069
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,3,10,0.7,0.0,0.344367927060928,0.1170817088541487
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,4,10,0.6,0.2,0.6677479861327751,0.24109730142058466
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,5,10,1.0,0.0,0.2469148766506406,0.06323289908662891
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,6,10,1.0,0.0,0.13559342045877806,0.03235192591715079
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,7,10,0.9,0.0,0.17503938782501535,0.05329665748520766
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,8,10,0.9,0.1,0.3078095346756941,0.09375998188600392
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,9,10,0.9,0.0,0.2414939998861172,0.07135380790915058
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,10,10,0.8,0.1,0.4312811481632079,0.13660179551458965
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,11,10,0.7,0.0,0.4037100278678042,0.13101490409701894
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,12,10,0.9,0.0,0.27598387315121536,0.08121876410659382
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,13,10,1.0,0.0,0.12589682242183403,0.023618192558189154
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,14,10,1.0,0.0,0.15729835035490458,0.0374445915170263
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,15,10,0.6,0.2,0.7565708378311322,0.27433380860115325
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,16,10,1.0,0.0,0.19058792099456034,0.04917368424327251
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,17,10,0.7,0.1,0.5435774017193944,0.19068732175535325
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,18,10,0.8,0.2,0.6336043270127234,0.19471286157980253
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,19,10,0.9,0.1,0.316893657740062,0.09685277103885774
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,20,10,0.4,0.1,0.8356888739052503,0.3082392277735725
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,21,10,0.8,0.2,0.5284761874695674,0.16888805486459652
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,22,10,0.8,0.1,0.4932435092559895,0.1483570646829446
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,23,10,0.8,0.1,0.31491529202460533,0.10180637017484387
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,24,10,1.0,0.0,0.1707983167265094,0.03566253867446447
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,25,10,0.7,0.2,0.5769528574826294,0.20661344560624526
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,26,10,0.7,0.0,0.5042965159423553,0.1859304408257319
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,27,10,0.6,0.2,0.6575548966634995,0.2397800427200052
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,28,10,0.8,0.0,0.411894418614028,0.14299362939239785
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,29,10,0.5,0.3,1.027428891673949,0.3612170870204759
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,30,10,0.7,0.1,0.599476353879471,0.21048920211159103
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,31,10,0.9,0.1,0.3038802829069104,0.09310908704780181
+protected_keep1,Protected source,9,42,conformer_b2,classic_weighted,32,10,1.0,0.0,0.1591308882145851,0.03098044275734515
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,1,10,0.9,0.0,0.22108367495714565,0.06670952369445331
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,2,10,1.0,0.0,0.1612661659493949,0.03300478864548813
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,3,10,0.8,0.0,0.4592650172766799,0.16267617483033875
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,4,10,0.6,0.2,0.6920837024295899,0.24025717474036118
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,5,10,0.9,0.0,0.2685574403972152,0.07784077367943747
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,6,10,0.9,0.0,0.18113632492601744,0.055025986335560974
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,7,10,0.9,0.0,0.20011307602043535,0.06441798337703153
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,8,10,0.9,0.1,0.28536969125115313,0.08663200222735012
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,9,10,0.9,0.1,0.28502291197292096,0.0837629849136877
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,10,10,0.8,0.1,0.507852260644907,0.15755278177811066
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,11,10,1.0,0.0,0.2919465798834643,0.08231977796393497
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,12,10,0.9,0.0,0.25607249582277747,0.07431552050394512
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,13,10,1.0,0.0,0.14133552018156112,0.03293752538979302
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,14,10,1.0,0.0,0.1842694578603829,0.04470962218796744
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,15,10,0.6,0.1,0.6327708829948964,0.2278985381297499
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,16,10,0.9,0.0,0.23247831062092644,0.06757703231484516
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,17,10,0.7,0.0,0.5436625470173639,0.19245756395831443
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,18,10,0.8,0.2,0.5672916374945405,0.1833840059920425
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,19,10,0.9,0.1,0.2932825166633855,0.0880905292919337
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,20,10,0.4,0.1,0.8236587975755836,0.2948153861310486
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,21,10,0.8,0.2,0.5382856409758889,0.16988764458110878
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,22,10,0.9,0.1,0.5049040627593183,0.14721231484632025
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,23,10,0.8,0.0,0.28160960199150586,0.09135359510492354
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,24,10,0.9,0.0,0.2570739972267478,0.07828000098501804
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,25,10,0.7,0.2,0.5525890355194818,0.199717380971358
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,26,10,0.9,0.1,0.3971710389592575,0.12979697868438095
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,27,10,0.7,0.1,0.5074309993521539,0.1808488222989374
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,28,10,0.9,0.1,0.378218504933473,0.11993885028254943
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,29,10,0.5,0.4,0.9598250206335912,0.3480790387817823
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,30,10,0.8,0.0,0.30363995766901625,0.09355124639390378
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,31,10,0.9,0.0,0.1871400057388371,0.05121889544235751
+protected_keep1,Protected source,9,42,conformer_b2,pattern_helpful,32,10,1.0,0.0,0.15965347707479433,0.035501576370601404
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,1,10,0.9,0.1,0.2973534312286466,0.09048973287196294
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,2,10,1.0,0.0,0.22597210339221196,0.057025700355036825
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,3,10,0.8,0.1,0.4695092944241785,0.1605696356757423
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,4,10,0.8,0.2,0.5220279053282634,0.1744243386599842
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,5,10,0.8,0.0,0.2861815241890132,0.08337914427023525
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,6,10,0.8,0.0,0.292600936478253,0.10021390572693067
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,7,10,0.9,0.1,0.23098581706705099,0.07272522437051387
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,8,10,0.9,0.0,0.23204979391363265,0.06290635401216263
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,9,10,0.9,0.1,0.3576929354956203,0.10984448276692087
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,10,10,0.8,0.1,0.493291519007135,0.15921443550148645
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,11,10,0.8,0.0,0.4865361314940717,0.16489708589508822
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,12,10,0.9,0.0,0.2580487534583294,0.07042957499993449
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,13,10,0.9,0.0,0.18667863559582712,0.05099423291566403
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,14,10,0.9,0.0,0.19578930189601812,0.04919649585286072
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,15,10,0.8,0.0,0.4066937228446628,0.13345117492333697
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,16,10,0.8,0.0,0.2955280772186192,0.0954766301564804
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,17,10,0.8,0.0,0.5147832015511591,0.18200076972325838
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,18,10,0.7,0.2,0.5592572326282117,0.19965333633264432
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,19,10,0.9,0.1,0.27105007706072654,0.08231920383033957
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,20,10,0.7,0.1,0.651609589475598,0.22177596962844884
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,21,10,0.7,0.1,0.49179071118935047,0.15979774607604216
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,22,10,0.5,0.1,0.6352458711750482,0.20954734554663768
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,23,10,0.9,0.0,0.22671398290267483,0.05575486364900972
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,24,10,0.8,0.0,0.3313974535202358,0.10667135592575072
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,25,10,0.8,0.1,0.4586978785601531,0.1632365571247815
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,26,10,0.9,0.0,0.2852169856190053,0.08066911285202587
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,27,10,0.9,0.0,0.3063243605166906,0.09653049714887463
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,28,10,0.8,0.0,0.3665963236800506,0.11693780787450794
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,29,10,0.6,0.3,0.8121810642266706,0.29873766217496955
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,30,10,1.0,0.0,0.23498464661340873,0.058100939621717515
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,31,10,1.0,0.0,0.15591152567085778,0.030207622022979087
+protected_keep1,Protected source,9,42,conformer_b2,unweighted,32,10,1.0,0.0,0.23452228072293146,0.06089810307459933
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,1,10,0.8,0.0,0.3595758173037014,0.11568835261124315
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,2,10,0.7,0.2,0.6122841676824009,0.216487276591657
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,3,10,0.3,0.4,1.1631722388742582,0.4158529138177018
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,4,10,0.6,0.4,1.0072671212839088,0.32785413742471486
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,5,10,0.6,0.3,0.8576731319346994,0.2800485294266579
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,6,10,0.6,0.1,0.42635024808377686,0.14841181660661618
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,7,10,0.6,0.2,0.7049897510659383,0.25481532498019177
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,8,10,0.7,0.0,0.39683515848781825,0.1317721208685209
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,9,10,0.9,0.1,0.4296620738207917,0.12427851574047186
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,10,10,0.7,0.2,0.708462570248712,0.24185321646673758
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,11,10,0.7,0.2,0.571024651940097,0.19911203828766497
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,12,10,0.5,0.4,1.1415997279627867,0.3782473300162188
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,13,10,0.7,0.1,0.5223988005269466,0.17771849896738917
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,14,10,0.6,0.1,0.6943271425555684,0.22974122147353673
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,15,10,0.8,0.1,0.5422209537133664,0.1496525274629565
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,16,10,0.7,0.0,0.454565763359538,0.15842959031911757
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,17,10,0.7,0.1,0.6876489828104613,0.23645200330249438
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,18,10,0.7,0.1,0.5102178939059232,0.1749409005816596
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,19,10,0.7,0.1,0.6702748846699513,0.20827738423517533
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,20,10,0.8,0.1,0.6223227258156562,0.17826793103152166
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,21,10,0.6,0.3,0.7259366817333406,0.26292327215307676
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,22,10,0.7,0.1,0.5924176990180854,0.18497364185027962
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,23,10,0.8,0.0,0.3895244348340174,0.12567357576438953
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,24,10,0.6,0.2,0.9482965840513808,0.3007570576504364
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,25,10,0.8,0.2,0.5689512423121036,0.17528056837986342
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,26,10,0.5,0.2,0.8698568586521048,0.29615951892651937
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,27,10,0.8,0.1,0.6360922589210416,0.17571508442071773
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,28,10,0.6,0.3,0.8562445767296227,0.3043609343301906
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,29,10,0.5,0.3,1.2345842125768907,0.38391691459407995
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,30,10,0.7,0.3,0.9761389214383056,0.31670061416612355
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,31,10,0.5,0.3,1.1269353122785264,0.34787696404637725
+self_paced,Self-paced,1,42,conformer_b2,classic_weighted,32,10,0.6,0.3,1.014676002986044,0.3212273332032366
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,1,10,0.8,0.0,0.3195826948543224,0.09526063895730522
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,2,10,0.7,0.0,0.40413253267787697,0.145159123638849
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,3,10,0.7,0.1,0.7492584183203408,0.24815403181646914
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,4,10,0.6,0.2,0.6740452504742593,0.22919076489313617
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,5,10,0.7,0.1,0.6397954510710002,0.22193033413757726
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,6,10,0.9,0.0,0.252592676984311,0.07103231717170995
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,7,10,0.7,0.0,0.48734722120422136,0.17457015617203894
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,8,10,1.0,0.0,0.23645307422200884,0.058730835841152684
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,9,10,0.8,0.1,0.40332765793423997,0.12251924481223408
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,10,10,0.7,0.0,0.40526934107305257,0.13497959165270504
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,11,10,0.8,0.0,0.3783436954374823,0.1290633163500899
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,12,10,0.5,0.4,0.99656299916265,0.352494554808347
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,13,10,0.8,0.0,0.33113570863060227,0.10468093267912548
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,14,10,0.7,0.1,0.5665398176603506,0.17701295381400875
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,15,10,0.9,0.1,0.5081430257913377,0.14070231803875954
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,16,10,0.8,0.0,0.4627444427265151,0.1568231903784503
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,17,10,0.7,0.1,0.5411986389265288,0.18444608168897728
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,18,10,0.7,0.1,0.5414136785470626,0.1807669040264661
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,19,10,0.6,0.1,0.7619847158177325,0.24386676641526103
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,20,10,0.8,0.1,0.6381239156959182,0.18585518366023224
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,21,10,0.7,0.0,0.4839093358797887,0.1742143323594983
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,22,10,0.8,0.2,0.5967649801411874,0.19549526284347363
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,23,10,0.7,0.0,0.4479282347245587,0.15373996690703778
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,24,10,0.6,0.2,0.8487730233557613,0.2703331358031404
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,25,10,0.8,0.2,0.5365771560655087,0.1715154680922942
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,26,10,0.6,0.2,0.8047696416125311,0.265515444690554
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,27,10,0.8,0.1,0.6384074136589001,0.1840925237059665
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,28,10,0.6,0.3,0.8669234810824292,0.29988056793422124
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,29,10,0.5,0.3,1.2779778211329795,0.38822298674664546
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,30,10,0.5,0.2,0.978611142021259,0.3240693366404016
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,31,10,0.5,0.3,1.1613508957981733,0.34764545827218907
+self_paced,Self-paced,1,42,conformer_b2,loss_drop_protected,32,10,0.7,0.2,0.8204186618489195,0.2574894572426834
+self_paced,Self-paced,1,42,conformer_b2,self_paced,1,10,0.9,0.0,0.3195453754327509,0.09440835545622836
+self_paced,Self-paced,1,42,conformer_b2,self_paced,2,10,0.7,0.1,0.43060110404077856,0.1574152768747656
+self_paced,Self-paced,1,42,conformer_b2,self_paced,3,10,0.7,0.1,0.7053536832224843,0.23923686135305372
+self_paced,Self-paced,1,42,conformer_b2,self_paced,4,10,0.6,0.2,0.8815104749354014,0.2822101708914877
+self_paced,Self-paced,1,42,conformer_b2,self_paced,5,10,0.6,0.2,0.7430670846237657,0.25046736134574593
+self_paced,Self-paced,1,42,conformer_b2,self_paced,6,10,0.8,0.0,0.3270272901538382,0.10976982522477956
+self_paced,Self-paced,1,42,conformer_b2,self_paced,7,10,0.7,0.1,0.5645368991543014,0.19737988716109384
+self_paced,Self-paced,1,42,conformer_b2,self_paced,8,10,1.0,0.0,0.23875018374025792,0.05766252465584236
+self_paced,Self-paced,1,42,conformer_b2,self_paced,9,10,0.9,0.1,0.4626131731465165,0.13348547696861424
+self_paced,Self-paced,1,42,conformer_b2,self_paced,10,10,0.8,0.1,0.4310979034246766,0.13878719121767863
+self_paced,Self-paced,1,42,conformer_b2,self_paced,11,10,0.9,0.1,0.43533549399067384,0.1368909439405192
+self_paced,Self-paced,1,42,conformer_b2,self_paced,12,10,0.5,0.4,1.016180757350074,0.3521799598107872
+self_paced,Self-paced,1,42,conformer_b2,self_paced,13,10,0.9,0.1,0.3677898233914187,0.11306374488919994
+self_paced,Self-paced,1,42,conformer_b2,self_paced,14,10,0.7,0.2,0.6322288258679334,0.20296637339015647
+self_paced,Self-paced,1,42,conformer_b2,self_paced,15,10,0.9,0.1,0.5273529694897513,0.12383617719235603
+self_paced,Self-paced,1,42,conformer_b2,self_paced,16,10,0.7,0.0,0.4812948446510766,0.16549612762193608
+self_paced,Self-paced,1,42,conformer_b2,self_paced,17,10,0.6,0.1,0.6542275967569624,0.23602723288824157
+self_paced,Self-paced,1,42,conformer_b2,self_paced,18,10,0.7,0.1,0.6103610545299422,0.20978592371176008
+self_paced,Self-paced,1,42,conformer_b2,self_paced,19,10,0.6,0.1,0.9182664173518109,0.28262129280998205
+self_paced,Self-paced,1,42,conformer_b2,self_paced,20,10,0.8,0.1,0.7034669617723,0.1842219530437318
+self_paced,Self-paced,1,42,conformer_b2,self_paced,21,10,0.6,0.2,0.6747982225906733,0.2461774002414611
+self_paced,Self-paced,1,42,conformer_b2,self_paced,22,10,0.7,0.1,0.5998588361492284,0.20101580436929237
+self_paced,Self-paced,1,42,conformer_b2,self_paced,23,10,0.8,0.0,0.34800472090105006,0.10925494276821693
+self_paced,Self-paced,1,42,conformer_b2,self_paced,24,10,0.6,0.3,1.0867691169308722,0.32095968233797006
+self_paced,Self-paced,1,42,conformer_b2,self_paced,25,10,0.8,0.2,0.6558752359667578,0.18384934347177878
+self_paced,Self-paced,1,42,conformer_b2,self_paced,26,10,0.5,0.2,1.0556342906946494,0.332478908848303
+self_paced,Self-paced,1,42,conformer_b2,self_paced,27,10,0.8,0.2,0.7902899703090046,0.21313271195670175
+self_paced,Self-paced,1,42,conformer_b2,self_paced,28,10,0.6,0.3,1.106282253290011,0.3545792358640597
+self_paced,Self-paced,1,42,conformer_b2,self_paced,29,10,0.6,0.3,1.4200507028711677,0.36671914117774496
+self_paced,Self-paced,1,42,conformer_b2,self_paced,30,10,0.5,0.3,1.1134692765610592,0.35196064351982165
+self_paced,Self-paced,1,42,conformer_b2,self_paced,31,10,0.5,0.3,1.2531051750148001,0.35602538053438837
+self_paced,Self-paced,1,42,conformer_b2,self_paced,32,10,0.6,0.3,1.1442345726670917,0.3354498266492489
+self_paced,Self-paced,1,42,conformer_b2,unweighted,1,10,0.9,0.0,0.42177445056781737,0.12903771723906104
+self_paced,Self-paced,1,42,conformer_b2,unweighted,2,10,0.7,0.0,0.3701146789825699,0.11886319061193037
+self_paced,Self-paced,1,42,conformer_b2,unweighted,3,10,0.7,0.1,0.631123254093615,0.22215434641221465
+self_paced,Self-paced,1,42,conformer_b2,unweighted,4,10,0.6,0.1,0.6587093671194357,0.23011640564910887
+self_paced,Self-paced,1,42,conformer_b2,unweighted,5,10,0.7,0.1,0.567866995249134,0.19646753879394574
+self_paced,Self-paced,1,42,conformer_b2,unweighted,6,10,0.8,0.0,0.3503897597728978,0.1062951528035971
+self_paced,Self-paced,1,42,conformer_b2,unweighted,7,10,0.7,0.0,0.48129291205837516,0.16419172481299418
+self_paced,Self-paced,1,42,conformer_b2,unweighted,8,10,1.0,0.0,0.34872868729965556,0.09566861500418797
+self_paced,Self-paced,1,42,conformer_b2,unweighted,9,10,0.9,0.1,0.3786429070541125,0.11897963522978601
+self_paced,Self-paced,1,42,conformer_b2,unweighted,10,10,0.8,0.0,0.4348578179944441,0.13688149997444626
+self_paced,Self-paced,1,42,conformer_b2,unweighted,11,10,0.9,0.0,0.3799582237611757,0.11931666166696156
+self_paced,Self-paced,1,42,conformer_b2,unweighted,12,10,0.6,0.1,0.6767286013406153,0.25240364194838055
+self_paced,Self-paced,1,42,conformer_b2,unweighted,13,10,0.8,0.0,0.3746303056643286,0.11509389545279318
+self_paced,Self-paced,1,42,conformer_b2,unweighted,14,10,0.8,0.1,0.48743920490858955,0.15969265721154116
+self_paced,Self-paced,1,42,conformer_b2,unweighted,15,10,0.9,0.1,0.5058921760448583,0.14691288499998106
+self_paced,Self-paced,1,42,conformer_b2,unweighted,16,10,0.8,0.0,0.4711695876556627,0.15670679440396082
+self_paced,Self-paced,1,42,conformer_b2,unweighted,17,10,0.7,0.0,0.5357428331051104,0.18410884295206373
+self_paced,Self-paced,1,42,conformer_b2,unweighted,18,10,0.8,0.0,0.42500447427782195,0.13876821909202158
+self_paced,Self-paced,1,42,conformer_b2,unweighted,19,10,0.6,0.1,0.7432536095497954,0.2552402455688484
+self_paced,Self-paced,1,42,conformer_b2,unweighted,20,10,0.9,0.1,0.6014688634162362,0.17622114736759886
+self_paced,Self-paced,1,42,conformer_b2,unweighted,21,10,0.6,0.0,0.47244518773295985,0.16232962571843762
+self_paced,Self-paced,1,42,conformer_b2,unweighted,22,10,0.8,0.1,0.5258619060002487,0.17576563169051734
+self_paced,Self-paced,1,42,conformer_b2,unweighted,23,10,0.9,0.0,0.39740948913806007,0.1208569402578534
+self_paced,Self-paced,1,42,conformer_b2,unweighted,24,10,0.7,0.2,0.7329297525469316,0.25564439136446876
+self_paced,Self-paced,1,42,conformer_b2,unweighted,25,10,0.8,0.1,0.4284707150157477,0.14647254339888188
+self_paced,Self-paced,1,42,conformer_b2,unweighted,26,10,0.7,0.1,0.6923671795733616,0.2423616303956436
+self_paced,Self-paced,1,42,conformer_b2,unweighted,27,10,0.8,0.1,0.5998133694155838,0.18448597879120737
+self_paced,Self-paced,1,42,conformer_b2,unweighted,28,10,0.6,0.1,0.6630356179900371,0.24905219207196838
+self_paced,Self-paced,1,42,conformer_b2,unweighted,29,10,0.6,0.2,1.0114136394884745,0.3215871439552783
+self_paced,Self-paced,1,42,conformer_b2,unweighted,30,10,0.6,0.1,0.8696561850705905,0.29714941407689377
+self_paced,Self-paced,1,42,conformer_b2,unweighted,31,10,0.5,0.2,0.9313317009986257,0.29387769693066434
+self_paced,Self-paced,1,42,conformer_b2,unweighted,32,10,0.6,0.2,0.7914196621879036,0.2695823337075757
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,1,10,0.7,0.0,0.4537712953101306,0.15672576247335698
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,2,10,0.7,0.1,0.5208082333914728,0.18300395405848777
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,3,10,0.6,0.3,0.8053947962792668,0.2786852946070629
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,4,10,1.0,0.0,0.23446879405226664,0.06088590607640039
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,5,10,0.6,0.3,0.8212212935872392,0.28955786448521126
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,6,10,0.9,0.0,0.1918753172543814,0.04946547747256265
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,7,10,0.8,0.0,0.2497621464501453,0.07408322795207645
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,8,10,0.7,0.0,0.4595069689854629,0.15429684443549407
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,9,10,0.8,0.0,0.3419627855929394,0.11183527602121557
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,10,10,0.8,0.1,0.38972990554124065,0.12971720714841092
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,11,10,0.7,0.1,0.4798245183242316,0.15642173478412838
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,12,10,0.9,0.0,0.30810331375147426,0.08924266384829607
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,13,10,1.0,0.0,0.24433166744203844,0.0629561309045407
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,14,10,1.0,0.0,0.19419757527433126,0.04190851244106493
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,15,10,0.9,0.1,0.3917540312444949,0.11105413883667285
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,16,10,0.9,0.0,0.17443019904234724,0.042484297997483544
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,17,10,0.7,0.2,0.909069401603405,0.28827273448294016
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,18,10,0.4,0.5,1.2713089508023403,0.4276934495678814
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,19,10,0.6,0.4,1.011437581848479,0.350034498007204
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,20,10,0.6,0.1,0.775343088591233,0.27727355140714444
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,21,10,0.7,0.2,0.7774891248372173,0.25541494027565087
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,22,10,0.4,0.4,1.3103361832529719,0.45592457728437763
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,23,10,0.8,0.1,0.5106900803527478,0.15133998501462254
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,24,10,0.7,0.2,0.8003921731421324,0.2676618516637216
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,25,10,0.8,0.1,0.3965316897247226,0.1255060805912492
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,26,10,0.6,0.1,0.539388430227239,0.19533445790256918
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,27,10,0.5,0.3,0.9927047288851923,0.3608362621736386
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,28,10,0.7,0.3,0.7625696921868144,0.26514035091867066
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,29,10,0.6,0.2,0.8347813022024558,0.2794587827348815
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,30,10,0.7,0.2,0.6997098826061807,0.20793883103631203
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,31,10,0.5,0.2,0.9661633238525755,0.34809239660993246
+self_paced,Self-paced,5,42,conformer_b2,classic_weighted,32,10,0.7,0.1,0.5168693088085092,0.17496245622512738
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,1,10,0.8,0.0,0.5183753836906132,0.17667198367882112
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,2,10,0.8,0.1,0.4301884627277025,0.1399570698094773
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,3,10,0.7,0.1,0.5957117314054774,0.2103616003820974
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,4,10,0.9,0.0,0.26672685777911964,0.0727692340084037
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,5,10,0.6,0.1,0.7964862695976392,0.2870406629862018
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,6,10,1.0,0.0,0.16009148154084782,0.03111742220468978
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,7,10,0.9,0.0,0.3072459965668991,0.09524675481189748
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,8,10,0.5,0.0,0.6356024406657043,0.23123972271879634
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,9,10,0.9,0.0,0.3720133276820077,0.115750871639735
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,10,10,1.0,0.0,0.2887562315772347,0.07987807604416616
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,11,10,0.6,0.1,0.5645398728653188,0.18949514172867582
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,12,10,0.9,0.0,0.3542934919743197,0.1035686846508341
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,13,10,0.8,0.0,0.4213147630022084,0.1405085822803534
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,14,10,1.0,0.0,0.2380007450476362,0.05914654327747517
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,15,10,0.9,0.0,0.32774777314985803,0.09935171924206421
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,16,10,0.9,0.0,0.26710614650512454,0.07761633820825839
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,17,10,0.7,0.2,0.885984348576849,0.27603567653798977
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,18,10,0.4,0.4,1.2286683341632836,0.4161021941192596
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,19,10,0.6,0.4,1.0109158629998394,0.33941561261604714
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,20,10,0.6,0.3,0.9081205081316506,0.3208541001190641
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,21,10,0.5,0.2,0.7886031272493903,0.277934766010567
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,22,10,0.4,0.4,1.2561300884056268,0.43739514715449684
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,23,10,0.8,0.1,0.5065398201219364,0.15139840455162007
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,24,10,0.6,0.2,0.8927449434647373,0.3070133884017829
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,25,10,0.7,0.1,0.4959844567419762,0.1669406394909027
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,26,10,0.6,0.1,0.6452467321951246,0.2365795332971196
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,27,10,0.4,0.3,1.0853440086413297,0.3908879385780152
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,28,10,0.5,0.2,0.857431562718783,0.30335653795492223
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,29,10,0.5,0.2,0.9554185135695409,0.332696614617814
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,30,10,0.7,0.2,0.7476517283109276,0.22709584040667172
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,31,10,0.5,0.3,0.982494438058953,0.3507509579360599
+self_paced,Self-paced,5,42,conformer_b2,loss_drop_protected,32,10,0.6,0.1,0.6483047578032656,0.2303088234742973
+self_paced,Self-paced,5,42,conformer_b2,self_paced,1,10,0.8,0.1,0.4433423057376954,0.14579711239344098
+self_paced,Self-paced,5,42,conformer_b2,self_paced,2,10,0.8,0.1,0.4160654121169987,0.13119671449255974
+self_paced,Self-paced,5,42,conformer_b2,self_paced,3,10,0.7,0.2,0.6419150056075857,0.22591804632604795
+self_paced,Self-paced,5,42,conformer_b2,self_paced,4,10,0.9,0.0,0.23814802628873685,0.07125659871355668
+self_paced,Self-paced,5,42,conformer_b2,self_paced,5,10,0.6,0.1,0.7144374649658584,0.24887563789211758
+self_paced,Self-paced,5,42,conformer_b2,self_paced,6,10,1.0,0.0,0.11393246144266682,0.0170024524937614
+self_paced,Self-paced,5,42,conformer_b2,self_paced,7,10,0.9,0.0,0.27397612848269653,0.08677894102769808
+self_paced,Self-paced,5,42,conformer_b2,self_paced,8,10,0.6,0.1,0.6034995676891585,0.2110542554832444
+self_paced,Self-paced,5,42,conformer_b2,self_paced,9,10,0.9,0.1,0.35912193707694096,0.11588365983130722
+self_paced,Self-paced,5,42,conformer_b2,self_paced,10,10,1.0,0.0,0.18732055050908164,0.04333531601538896
+self_paced,Self-paced,5,42,conformer_b2,self_paced,11,10,0.7,0.1,0.5240466655802883,0.17697595380106274
+self_paced,Self-paced,5,42,conformer_b2,self_paced,12,10,0.9,0.0,0.2855674507751137,0.08411895106698737
+self_paced,Self-paced,5,42,conformer_b2,self_paced,13,10,0.8,0.0,0.37486118259724044,0.12383320359514811
+self_paced,Self-paced,5,42,conformer_b2,self_paced,14,10,1.0,0.0,0.11637484158422291,0.016275459534380497
+self_paced,Self-paced,5,42,conformer_b2,self_paced,15,10,0.9,0.0,0.22373885719231684,0.06449022958080433
+self_paced,Self-paced,5,42,conformer_b2,self_paced,16,10,0.9,0.1,0.25361607756045323,0.07598593566860848
+self_paced,Self-paced,5,42,conformer_b2,self_paced,17,10,0.7,0.3,0.8511101981248839,0.26279414449648203
+self_paced,Self-paced,5,42,conformer_b2,self_paced,18,10,0.5,0.4,1.2159119779998415,0.3983190759994034
+self_paced,Self-paced,5,42,conformer_b2,self_paced,19,10,0.6,0.4,1.0103819540745482,0.3344180172000996
+self_paced,Self-paced,5,42,conformer_b2,self_paced,20,10,0.5,0.4,0.9743488340498878,0.34084747755601974
+self_paced,Self-paced,5,42,conformer_b2,self_paced,21,10,0.6,0.2,0.8281121135172574,0.2840747540482008
+self_paced,Self-paced,5,42,conformer_b2,self_paced,22,10,0.4,0.5,1.3758382080946845,0.4657430646491677
+self_paced,Self-paced,5,42,conformer_b2,self_paced,23,10,0.8,0.1,0.4982031595529858,0.15363067513866993
+self_paced,Self-paced,5,42,conformer_b2,self_paced,24,10,0.5,0.3,1.056657720088458,0.3731547769564994
+self_paced,Self-paced,5,42,conformer_b2,self_paced,25,10,0.7,0.1,0.5689919310315802,0.19703649463271883
+self_paced,Self-paced,5,42,conformer_b2,self_paced,26,10,0.6,0.3,0.8154431995732938,0.29011148563025885
+self_paced,Self-paced,5,42,conformer_b2,self_paced,27,10,0.4,0.6,1.323900047216209,0.46557742790607604
+self_paced,Self-paced,5,42,conformer_b2,self_paced,28,10,0.6,0.3,0.8687939633923124,0.30089184363416005
+self_paced,Self-paced,5,42,conformer_b2,self_paced,29,10,0.5,0.4,1.1144610356543734,0.386373766073773
+self_paced,Self-paced,5,42,conformer_b2,self_paced,30,10,0.7,0.2,0.7207499833646881,0.2276635200288067
+self_paced,Self-paced,5,42,conformer_b2,self_paced,31,10,0.5,0.3,0.9817085565639145,0.34005507036527877
+self_paced,Self-paced,5,42,conformer_b2,self_paced,32,10,0.6,0.2,0.7596472011774027,0.2683352889341962
+self_paced,Self-paced,5,42,conformer_b2,unweighted,1,10,0.8,0.0,0.4902361036159979,0.16705221243762414
+self_paced,Self-paced,5,42,conformer_b2,unweighted,2,10,0.8,0.0,0.45039974285922924,0.153559639039029
+self_paced,Self-paced,5,42,conformer_b2,unweighted,3,10,0.6,0.3,0.6823912894230588,0.24455445825429284
+self_paced,Self-paced,5,42,conformer_b2,unweighted,4,10,0.9,0.0,0.24428731936875944,0.0630798175165492
+self_paced,Self-paced,5,42,conformer_b2,unweighted,5,10,0.6,0.1,0.7250304753586935,0.2571240449898392
+self_paced,Self-paced,5,42,conformer_b2,unweighted,6,10,0.9,0.0,0.2019202558959885,0.04739961937486412
+self_paced,Self-paced,5,42,conformer_b2,unweighted,7,10,0.8,0.0,0.3008697094895943,0.09155263670159478
+self_paced,Self-paced,5,42,conformer_b2,unweighted,8,10,0.7,0.0,0.508841223887178,0.17234792025159426
+self_paced,Self-paced,5,42,conformer_b2,unweighted,9,10,0.9,0.0,0.33836369955999845,0.10245732680762092
+self_paced,Self-paced,5,42,conformer_b2,unweighted,10,10,0.9,0.0,0.29753930749020996,0.08643508067163116
+self_paced,Self-paced,5,42,conformer_b2,unweighted,11,10,0.8,0.1,0.492760370026344,0.164578513759911
+self_paced,Self-paced,5,42,conformer_b2,unweighted,12,10,0.9,0.0,0.3401329281170507,0.09646901561084446
+self_paced,Self-paced,5,42,conformer_b2,unweighted,13,10,0.9,0.0,0.33905777727042297,0.10079885215520432
+self_paced,Self-paced,5,42,conformer_b2,unweighted,14,10,1.0,0.0,0.22126448388748482,0.04984890247044058
+self_paced,Self-paced,5,42,conformer_b2,unweighted,15,10,0.9,0.1,0.3210976161952477,0.09426779957202584
+self_paced,Self-paced,5,42,conformer_b2,unweighted,16,10,0.9,0.0,0.21043739046354765,0.05190532795975857
+self_paced,Self-paced,5,42,conformer_b2,unweighted,17,10,0.7,0.2,0.8305612485571373,0.2714749394273769
+self_paced,Self-paced,5,42,conformer_b2,unweighted,18,10,0.4,0.4,1.1359517084248343,0.4033468251838201
+self_paced,Self-paced,5,42,conformer_b2,unweighted,19,10,0.6,0.3,0.8894111287132809,0.3136503555855271
+self_paced,Self-paced,5,42,conformer_b2,unweighted,20,10,0.6,0.2,0.7722244597968226,0.2770199540828463
+self_paced,Self-paced,5,42,conformer_b2,unweighted,21,10,0.5,0.2,0.7728806850878078,0.2655959532441184
+self_paced,Self-paced,5,42,conformer_b2,unweighted,22,10,0.4,0.3,1.154274490743569,0.41576436977170295
+self_paced,Self-paced,5,42,conformer_b2,unweighted,23,10,0.8,0.1,0.48224296814419076,0.14687867424378562
+self_paced,Self-paced,5,42,conformer_b2,unweighted,24,10,0.6,0.2,0.8139649187663757,0.28523890579159933
+self_paced,Self-paced,5,42,conformer_b2,unweighted,25,10,0.8,0.1,0.45969205649655354,0.14993600776656085
+self_paced,Self-paced,5,42,conformer_b2,unweighted,26,10,0.6,0.1,0.6067875944986073,0.2223019868561525
+self_paced,Self-paced,5,42,conformer_b2,unweighted,27,10,0.4,0.3,1.0558542427701996,0.38860747547695496
+self_paced,Self-paced,5,42,conformer_b2,unweighted,28,10,0.6,0.2,0.7556112922648439,0.27127552275428335
+self_paced,Self-paced,5,42,conformer_b2,unweighted,29,10,0.5,0.2,0.871879340682114,0.30937503487257717
+self_paced,Self-paced,5,42,conformer_b2,unweighted,30,10,0.7,0.2,0.6629747772748188,0.20865908321273743
+self_paced,Self-paced,5,42,conformer_b2,unweighted,31,10,0.5,0.3,0.9314883248308172,0.3376598862042286
+self_paced,Self-paced,5,42,conformer_b2,unweighted,32,10,0.6,0.1,0.5863931028118842,0.2080957219986071
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,1,10,0.9,0.1,0.2991497970691802,0.09590793334820953
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,2,10,0.8,0.0,0.2707839617932782,0.0806259986550962
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,3,10,0.8,0.1,0.45876472796726686,0.16040480083350375
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,4,10,0.7,0.2,0.5792235865018645,0.19427960388749074
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,5,10,0.9,0.0,0.3112148258249462,0.09299649134083365
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,6,10,0.8,0.0,0.249981450302585,0.08419106153522296
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,7,10,0.9,0.0,0.17563464547524246,0.05320547255599071
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,8,10,0.9,0.0,0.2358037001818118,0.06869947147168701
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,9,10,0.8,0.1,0.3674274523185247,0.11729244374841415
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,10,10,0.8,0.1,0.46631321288150823,0.15160050316295343
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,11,10,0.7,0.0,0.4081681826943324,0.1375195158603695
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,12,10,0.9,0.0,0.2855700450859741,0.08416073312390424
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,13,10,1.0,0.0,0.15599669449784492,0.03620487985994001
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,14,10,0.9,0.0,0.18309263272113582,0.045343340080912876
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,15,10,0.6,0.0,0.4902472920613691,0.17309169021494544
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,16,10,0.8,0.0,0.2808126844790081,0.08998048630097792
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,17,10,0.8,0.0,0.38995351125236394,0.12642962761564522
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,18,10,0.7,0.1,0.5856054535209605,0.20389356949857004
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,19,10,0.9,0.1,0.30920316242313833,0.0906192645059873
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,20,10,0.7,0.1,0.7291784339619989,0.25271957326106864
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,21,10,0.7,0.1,0.5252516226009847,0.170984967893716
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,22,10,0.7,0.1,0.6376407092262649,0.2007970648776048
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,23,10,0.9,0.0,0.2585363704382894,0.07644288020750604
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,24,10,0.8,0.0,0.3219448440723607,0.10433468666591046
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,25,10,0.7,0.0,0.46851550840584794,0.1691353358927125
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,26,10,0.8,0.0,0.3293619425343346,0.10428579224075105
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,27,10,0.8,0.0,0.32871213887299977,0.10881009951218903
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,28,10,0.9,0.0,0.3613838874897412,0.11440183970024369
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,29,10,0.5,0.3,0.8259918766407164,0.30516272910210523
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,30,10,0.9,0.0,0.26152440477651184,0.06969347748440939
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,31,10,0.9,0.0,0.19392421019804457,0.05249294790646071
+self_paced,Self-paced,9,42,conformer_b2,classic_weighted,32,10,1.0,0.0,0.21259610338498391,0.05228273192754516
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,1,10,0.9,0.0,0.2905113902722404,0.08034276582871695
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,2,10,1.0,0.0,0.24174542544380584,0.06086528168504628
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,3,10,0.7,0.0,0.40113018424026914,0.13467164851154992
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,4,10,0.7,0.1,0.5808956189979632,0.20250907769792667
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,5,10,0.9,0.0,0.33306711358731145,0.0972437725777997
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,6,10,0.9,0.0,0.22196581383099795,0.05960321045696404
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,7,10,0.9,0.0,0.20391601867428638,0.055759656462398464
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,8,10,0.9,0.0,0.3280249341696776,0.09698432929846842
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,9,10,0.9,0.0,0.3443816000686399,0.10059751227034179
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,10,10,0.8,0.1,0.4253637971353087,0.13545655718541735
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,11,10,0.8,0.0,0.42722581857981573,0.13393258291181667
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,12,10,0.9,0.0,0.39174955496236274,0.12261151796744005
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,13,10,0.9,0.0,0.22329788755295404,0.056760018473369825
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,14,10,1.0,0.0,0.24615116617019667,0.06044825964488452
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,15,10,0.6,0.1,0.5590381096886095,0.1952815069666899
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,16,10,0.9,0.0,0.29554702881964884,0.0874585684738538
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,17,10,0.7,0.0,0.5171825791935195,0.17762376766457016
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,18,10,0.8,0.0,0.48366876445428214,0.16248780409538582
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,19,10,0.9,0.0,0.31664776330469663,0.09737783791369792
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,20,10,0.5,0.1,0.651342923264343,0.23654907107740658
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,21,10,0.8,0.0,0.4407865959565268,0.14706251854512034
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,22,10,0.9,0.1,0.5513713455071149,0.17793409542964056
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,23,10,0.8,0.0,0.34004671310714,0.10028793219418249
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,24,10,0.9,0.0,0.34749393296148556,0.10367104179773831
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,25,10,0.7,0.0,0.44210980030379965,0.15491362360994607
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,26,10,0.8,0.0,0.46484732559006636,0.1620005167374761
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,27,10,0.6,0.0,0.5083707158786837,0.18642068455432995
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,28,10,0.8,0.0,0.45388571650561194,0.15336692416939074
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,29,10,0.5,0.3,0.8405751291479339,0.31270642842055707
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,30,10,0.8,0.0,0.3966440749809569,0.12281567415542265
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,31,10,0.9,0.0,0.26975689248317425,0.07710713608691182
+self_paced,Self-paced,9,42,conformer_b2,loss_drop_protected,32,10,1.0,0.0,0.24695763824966396,0.05998004116898179
+self_paced,Self-paced,9,42,conformer_b2,self_paced,1,10,0.8,0.0,0.28538043866605456,0.09313136508290747
+self_paced,Self-paced,9,42,conformer_b2,self_paced,2,10,1.0,0.0,0.14504613564255006,0.03342463050134405
+self_paced,Self-paced,9,42,conformer_b2,self_paced,3,10,0.8,0.0,0.42556349113373565,0.14731185583544448
+self_paced,Self-paced,9,42,conformer_b2,self_paced,4,10,0.7,0.2,0.6827562140836515,0.23198923884761183
+self_paced,Self-paced,9,42,conformer_b2,self_paced,5,10,0.9,0.0,0.25570159425161626,0.07351466129558644
+self_paced,Self-paced,9,42,conformer_b2,self_paced,6,10,0.8,0.0,0.2385720876839033,0.07808343494670908
+self_paced,Self-paced,9,42,conformer_b2,self_paced,7,10,0.9,0.0,0.20194301132000012,0.06511475224733065
+self_paced,Self-paced,9,42,conformer_b2,self_paced,8,10,0.8,0.0,0.3056485958018096,0.10171286372670493
+self_paced,Self-paced,9,42,conformer_b2,self_paced,9,10,0.8,0.0,0.34335687640602636,0.11568747356743173
+self_paced,Self-paced,9,42,conformer_b2,self_paced,10,10,0.8,0.1,0.45181418840753995,0.14156121986273248
+self_paced,Self-paced,9,42,conformer_b2,self_paced,11,10,0.7,0.0,0.38894065210791123,0.13383594236662183
+self_paced,Self-paced,9,42,conformer_b2,self_paced,12,10,0.9,0.1,0.34266183802752825,0.09937676386869151
+self_paced,Self-paced,9,42,conformer_b2,self_paced,13,10,0.9,0.0,0.15292253619950813,0.03842300866677288
+self_paced,Self-paced,9,42,conformer_b2,self_paced,14,10,1.0,0.0,0.15219496480339548,0.02856608446737625
+self_paced,Self-paced,9,42,conformer_b2,self_paced,15,10,0.7,0.1,0.7399230880979356,0.23613228479393927
+self_paced,Self-paced,9,42,conformer_b2,self_paced,16,10,0.9,0.0,0.22745872820400584,0.06687703851861852
+self_paced,Self-paced,9,42,conformer_b2,self_paced,17,10,0.7,0.1,0.6623069404416965,0.2279652072480763
+self_paced,Self-paced,9,42,conformer_b2,self_paced,18,10,0.7,0.2,0.6034238675613554,0.19747039257638574
+self_paced,Self-paced,9,42,conformer_b2,self_paced,19,10,0.9,0.1,0.3199866639300376,0.09624905935010128
+self_paced,Self-paced,9,42,conformer_b2,self_paced,20,10,0.4,0.1,0.7931751239706579,0.2934122784907485
+self_paced,Self-paced,9,42,conformer_b2,self_paced,21,10,0.7,0.1,0.47445613342862253,0.16632479808228304
+self_paced,Self-paced,9,42,conformer_b2,self_paced,22,10,0.8,0.1,0.5276147788201259,0.1651817965641533
+self_paced,Self-paced,9,42,conformer_b2,self_paced,23,10,0.9,0.0,0.2478877857190937,0.0677836769679856
+self_paced,Self-paced,9,42,conformer_b2,self_paced,24,10,0.8,0.1,0.35769786147812804,0.11673775930876078
+self_paced,Self-paced,9,42,conformer_b2,self_paced,25,10,0.7,0.3,0.6855338025166995,0.2338121494821192
+self_paced,Self-paced,9,42,conformer_b2,self_paced,26,10,0.7,0.1,0.45793695343802776,0.16267517246164936
+self_paced,Self-paced,9,42,conformer_b2,self_paced,27,10,0.9,0.0,0.3967080273906089,0.13646194386794375
+self_paced,Self-paced,9,42,conformer_b2,self_paced,28,10,0.8,0.1,0.4148607103457624,0.14044809512468617
+self_paced,Self-paced,9,42,conformer_b2,self_paced,29,10,0.5,0.4,1.1828349350070406,0.39319026108517025
+self_paced,Self-paced,9,42,conformer_b2,self_paced,30,10,0.9,0.0,0.324880711748849,0.10074050538837356
+self_paced,Self-paced,9,42,conformer_b2,self_paced,31,10,0.9,0.0,0.2510107529106238,0.07624216054985285
+self_paced,Self-paced,9,42,conformer_b2,self_paced,32,10,1.0,0.0,0.1640076883900339,0.035736658969156475
+self_paced,Self-paced,9,42,conformer_b2,unweighted,1,10,0.9,0.0,0.29497213106772563,0.0813311814944763
+self_paced,Self-paced,9,42,conformer_b2,unweighted,2,10,1.0,0.0,0.25934169141408336,0.06632772722779356
+self_paced,Self-paced,9,42,conformer_b2,unweighted,3,10,0.7,0.0,0.40874856972376594,0.13761749924199154
+self_paced,Self-paced,9,42,conformer_b2,unweighted,4,10,0.7,0.1,0.557031553250215,0.19234361138165362
+self_paced,Self-paced,9,42,conformer_b2,unweighted,5,10,0.9,0.0,0.3356058427595875,0.09794042289113107
+self_paced,Self-paced,9,42,conformer_b2,unweighted,6,10,0.9,0.0,0.22959124417233084,0.061036061974194686
+self_paced,Self-paced,9,42,conformer_b2,unweighted,7,10,0.9,0.0,0.20514883014715662,0.05590656003761722
+self_paced,Self-paced,9,42,conformer_b2,unweighted,8,10,0.9,0.0,0.3255304709790433,0.09508099716772822
+self_paced,Self-paced,9,42,conformer_b2,unweighted,9,10,0.9,0.0,0.3454552402453362,0.10024372647173478
+self_paced,Self-paced,9,42,conformer_b2,unweighted,10,10,0.8,0.1,0.4285400731955596,0.13648304536333702
+self_paced,Self-paced,9,42,conformer_b2,unweighted,11,10,0.7,0.0,0.4312838780939113,0.1356972231109999
+self_paced,Self-paced,9,42,conformer_b2,unweighted,12,10,0.9,0.0,0.38149523676216146,0.11744548481037254
+self_paced,Self-paced,9,42,conformer_b2,unweighted,13,10,0.9,0.0,0.23735351215391232,0.06136623183873695
+self_paced,Self-paced,9,42,conformer_b2,unweighted,14,10,1.0,0.0,0.25977453271179507,0.06656742947956329
+self_paced,Self-paced,9,42,conformer_b2,unweighted,15,10,0.7,0.0,0.5294816642120024,0.18319483081165552
+self_paced,Self-paced,9,42,conformer_b2,unweighted,16,10,0.9,0.0,0.3051325435232379,0.09292008350046144
+self_paced,Self-paced,9,42,conformer_b2,unweighted,17,10,0.7,0.0,0.48290588255328604,0.16216954334776962
+self_paced,Self-paced,9,42,conformer_b2,unweighted,18,10,0.7,0.0,0.48878623969943824,0.16444630474512556
+self_paced,Self-paced,9,42,conformer_b2,unweighted,19,10,0.9,0.0,0.3058163435379831,0.09242164098371444
+self_paced,Self-paced,9,42,conformer_b2,unweighted,20,10,0.6,0.1,0.6307703060125966,0.22709744375127466
+self_paced,Self-paced,9,42,conformer_b2,unweighted,21,10,0.8,0.0,0.4398588155771411,0.1460505920759718
+self_paced,Self-paced,9,42,conformer_b2,unweighted,22,10,0.9,0.1,0.5501650839363584,0.17805440022823543
+self_paced,Self-paced,9,42,conformer_b2,unweighted,23,10,0.8,0.0,0.32594898983402254,0.09279255197285993
+self_paced,Self-paced,9,42,conformer_b2,unweighted,24,10,0.8,0.0,0.36427708712750634,0.11091322095179408
+self_paced,Self-paced,9,42,conformer_b2,unweighted,25,10,0.7,0.0,0.42934376318099166,0.14910203454697488
+self_paced,Self-paced,9,42,conformer_b2,unweighted,26,10,0.8,0.0,0.42812064332286803,0.1434756523908298
+self_paced,Self-paced,9,42,conformer_b2,unweighted,27,10,0.6,0.0,0.4801515413024681,0.17329996509046086
+self_paced,Self-paced,9,42,conformer_b2,unweighted,28,10,0.8,0.0,0.44067196449638174,0.14543133973583527
+self_paced,Self-paced,9,42,conformer_b2,unweighted,29,10,0.5,0.3,0.8138547605979334,0.3029554629629234
+self_paced,Self-paced,9,42,conformer_b2,unweighted,30,10,0.9,0.0,0.3618391815640323,0.10647461017981348
+self_paced,Self-paced,9,42,conformer_b2,unweighted,31,10,0.9,0.0,0.25124485709301897,0.06698799115195994
+self_paced,Self-paced,9,42,conformer_b2,unweighted,32,10,1.0,0.0,0.2663383481053364,0.06815204939109418

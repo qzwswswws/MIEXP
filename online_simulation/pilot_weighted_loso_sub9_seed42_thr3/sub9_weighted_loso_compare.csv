@@ -1,0 +1,7 @@
+model,setting,target_subject,test_acc,best_val_acc,train_trials,effective_weight_sum
+eegnet,unfiltered,9,0.85,0.7103658536585366,3280,3280.0
+eegnet,filtered,9,0.684375,0.7697841726618705,2776,2776.0
+eegnet,weighted,9,0.775,0.6951219512195121,3280,2894.2998046875
+conformer_b2,unfiltered,9,0.775,0.6676829268292683,3280,3280.0
+conformer_b2,filtered,9,0.778125,0.7697841726618705,2776,2776.0
+conformer_b2,weighted,9,0.809375,0.6707317073170732,3280,2894.2998046875

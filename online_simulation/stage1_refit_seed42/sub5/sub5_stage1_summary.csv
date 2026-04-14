@@ -1,0 +1,4 @@
+target_subject,seed,strategy,n_rounds,mean_raw_acc,std_raw_acc,mean_abs_diff,meanacc_at_5,meanacc_at_10,meanacc_at_20,aulc10,aulc20,ttt_0p8,instability_6_20,tailacc_last10
+5,42,pretrained_online_ea,69,0.624638,0.197378,0.219118,0.540000,0.500000,0.525000,0.500000,0.518421,16,0.185714,0.550000
+5,42,pretrained_online_ea_upper_refit,69,0.700000,0.186501,0.161765,0.560000,0.500000,0.610000,0.511111,0.605263,7,0.221429,0.600000
+5,42,pretrained_upper_refit_no_ea,69,0.692754,0.177191,0.163235,0.560000,0.510000,0.605000,0.516667,0.600000,7,0.221429,0.600000

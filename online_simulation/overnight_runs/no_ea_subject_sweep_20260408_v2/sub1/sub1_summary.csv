@@ -1,0 +1,4 @@
+target_subject,seed,strategy,n_rounds,mean_raw_acc,std_raw_acc,mean_abs_diff,early5_mean,early10_mean,early20_mean,first_round_ge_0p8,count_ge_0p8_early20
+1,42,scratch,69,0.728986,0.164274,0.198529,0.640000,0.700000,0.725000,2,8
+1,42,pretrained_full,69,0.755072,0.161995,0.173529,0.840000,0.800000,0.790000,2,12
+1,42,pretrained_frozen_head,69,0.697101,0.166786,0.176471,0.760000,0.810000,0.705000,2,9

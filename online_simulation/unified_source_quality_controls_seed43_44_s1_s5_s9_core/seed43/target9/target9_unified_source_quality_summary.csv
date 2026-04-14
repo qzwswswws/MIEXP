@@ -1,0 +1,5 @@
+target_subject,seed,variant,kind,test_acc,best_val_acc,train_trials,effective_weight_sum,downweighted_trials,protected_trials
+9,43,unweighted,static,0.80625,0.7408536585365854,3280,3280.0,0,0
+9,43,classic_weighted,static,0.821875,0.7378048780487805,3280,2894.2998046875,626,0
+9,43,random_weighted,static,0.809375,0.7347560975609756,3280,2894.300048828125,626,0
+9,43,loss_drop_protected,dynamic,0.809375,0.7347560975609756,3280,3213.390975534916,132,2329

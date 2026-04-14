@@ -1,0 +1,4 @@
+variant,seed,train_trials,effective_weight_sum,downweighted_trials,upweighted_trials,best_val_acc,target_E_acc
+unweighted,42,3240,3240.0,0,0,0.7314814814814815,0.8
+classic_weighted,42,3240,2833.89990234375,610,0,0.7283950617283951,0.725
+pattern_helpful,42,3240,2834.5,608,0,0.7283950617283951,0.771875

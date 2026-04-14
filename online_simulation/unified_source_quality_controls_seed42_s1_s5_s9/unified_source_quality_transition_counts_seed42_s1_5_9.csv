@@ -1,0 +1,13 @@
+target_subject,seed,variant,wrong_to_right,right_to_wrong,same_right,same_wrong,net_gain
+1,42,classic_weighted,3,30,208,79,-27
+1,42,random_weighted,7,5,233,75,2
+1,42,pattern_helpful,3,30,208,79,-27
+1,42,loss_drop_protected,5,16,222,77,-11
+5,42,classic_weighted,11,7,219,83,4
+5,42,random_weighted,5,2,224,89,3
+5,42,pattern_helpful,10,7,219,84,3
+5,42,loss_drop_protected,4,7,219,90,-3
+9,42,classic_weighted,8,10,251,51,-2
+9,42,random_weighted,4,1,260,55,3
+9,42,pattern_helpful,13,13,248,46,0
+9,42,loss_drop_protected,3,3,258,56,0

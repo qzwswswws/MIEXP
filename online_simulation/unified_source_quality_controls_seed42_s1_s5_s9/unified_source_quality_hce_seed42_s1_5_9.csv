@@ -1,0 +1,16 @@
+target_subject,seed,variant,high_conf_error_rate
+1,42,classic_weighted,0.18125
+1,42,loss_drop_protected,0.115625
+1,42,pattern_helpful,0.18125
+1,42,random_weighted,0.05625
+1,42,unweighted,0.071875
+5,42,classic_weighted,0.14375
+5,42,loss_drop_protected,0.128125
+5,42,pattern_helpful,0.14375
+5,42,random_weighted,0.1125
+5,42,unweighted,0.125
+9,42,classic_weighted,0.04375
+9,42,loss_drop_protected,0.025
+9,42,pattern_helpful,0.05625
+9,42,random_weighted,0.015625
+9,42,unweighted,0.021875

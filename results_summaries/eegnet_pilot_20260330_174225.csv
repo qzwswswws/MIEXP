@@ -1,0 +1,11 @@
+subject,task_tag,channel_config,classes,best_acc,aver_acc,source,duration
+1,full_4class,full,"1,2,3,4",0.788194,0.716347,fresh_run,0:04:47.566516
+3,full_4class,full,"1,2,3,4",0.909722,0.785958,fresh_run,0:04:50.054983
+5,full_4class,full,"1,2,3,4",0.406250,0.346694,fresh_run,0:04:21.800710
+8,full_4class,full,"1,2,3,4",0.812500,0.724069,fresh_run,0:04:56.265155
+9,full_4class,full,"1,2,3,4",0.843750,0.753528,fresh_run,0:52:43.690964
+1,c3c4_2class,c3c4,"1,2",0.638889,0.601389,fresh_run,0:06:47.277658
+3,c3c4_2class,c3c4,"1,2",0.902778,0.846944,fresh_run,0:05:03.109207
+5,c3c4_2class,c3c4,"1,2",0.562500,0.513667,fresh_run,0:05:06.048646
+8,c3c4_2class,c3c4,"1,2",0.638889,0.597972,fresh_run,0:05:25.227528
+9,c3c4_2class,c3c4,"1,2",0.868056,0.838389,fresh_run,0:04:41.459588

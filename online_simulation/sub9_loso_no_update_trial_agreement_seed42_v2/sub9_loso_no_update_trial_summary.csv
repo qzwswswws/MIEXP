@@ -1,0 +1,13 @@
+method,test_acc,n_wrong_trials,mean_confidence
+diag_lda,0.5,160,0.0
+csp_lda,0.796875,65,0.5934887156391551
+mdm,0.7375,84,0.10865879754572796
+eegnet_unfiltered,0.85,48,0.16694165039807557
+eegnet_filtered,0.684375,101,0.5285459310747683
+eegnet_weighted,0.828125,55,0.27237228909507394
+conformer_b2_unfiltered,0.821875,57,0.5622575184330344
+conformer_b2_filtered,0.734375,85,0.8680512003600598
+conformer_b2_weighted,0.790625,67,0.6619174350053072
+raw_patch_transformer_unfiltered,0.8125,60,0.4948668643832207
+raw_patch_transformer_filtered,0.771875,73,0.8065692713484168
+raw_patch_transformer_weighted,0.7875,68,0.4843392808921635

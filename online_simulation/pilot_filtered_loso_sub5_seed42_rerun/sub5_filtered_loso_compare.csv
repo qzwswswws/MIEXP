@@ -1,0 +1,5 @@
+model,setting,target_subject,test_acc,best_val_acc,train_trials
+eegnet,unfiltered,5,0.65625,0.7055214723926381,3260
+eegnet,filtered,5,0.540625,0.8146341463414634,2048
+conformer_b2,unfiltered,5,0.615625,0.6871165644171779,3260
+conformer_b2,filtered,5,0.646875,0.9365853658536586,2048

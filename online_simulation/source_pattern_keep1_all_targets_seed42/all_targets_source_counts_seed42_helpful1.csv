@@ -1,0 +1,10 @@
+target_subject,seed,source_trials,classic_pattern_trials,classic_weighted_down_trials,candidate_helpful_pattern_trials,candidate_risky_nonpattern_trials
+1,42,3280,2088,615,131,99
+2,42,3280,2118,601,130,157
+3,42,3280,2099,615,97,50
+4,42,3260,1987,640,125,117
+5,42,3260,2048,617,131,123
+6,42,3280,2047,623,108,117
+7,42,3280,2075,600,101,177
+8,42,3240,2122,610,108,96
+9,42,3280,2060,626,229,275

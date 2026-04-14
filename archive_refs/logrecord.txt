@@ -1,0 +1,4 @@
+base oncopy329  
+logs5.0   window_size=1
+logs5.1   window_size=2
+logs5.2   window_size=3

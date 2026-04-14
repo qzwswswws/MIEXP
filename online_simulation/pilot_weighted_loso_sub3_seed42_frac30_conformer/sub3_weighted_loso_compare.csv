@@ -1,0 +1,4 @@
+model,setting,target_subject,test_acc,best_val_acc,train_trials,effective_weight_sum
+conformer_b2,unfiltered,3,0.553125,0.676829268292683,3280,3280.0
+conformer_b2,filtered,3,0.534375,0.9428571428571428,2099,2099.0
+conformer_b2,weighted,3,0.56875,0.6829268292682927,3280,2737.5
